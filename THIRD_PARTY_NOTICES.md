@@ -1,4 +1,4 @@
-THIRD-PARTY SOFTWARE IN NYXARA
+# <img src="logo.png" width="36" height="36" align="absmiddle" alt="Nyxara Logo" /> Third Party Software In Nyxara
 
 Nyxara contains or builds on the work listed here. Each part stays under its own licence.
 
