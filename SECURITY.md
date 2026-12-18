@@ -1,8 +1,18 @@
-# Security
+# Security Policy
 
-Only the latest release gets security fixes.
+## Supported Versions
 
-Please do not open a public issue for a security problem. On GitHub, open the *Security* tab of this repository and choose
-*Report a vulnerability*. Say which version you use, what can go wrong, and how to repeat it. Do not attach game files.
+Only the latest release of **Nyxara** receives security updates and fixes.
 
-A mod that contains malware is not a problem in Nyxara itself. Report it to the site you got it from.
+## Reporting a Vulnerability
+
+Please **do not** open a public issue for a security vulnerability. Instead, report it privately so it can be resolved before public disclosure:
+
+1. Go to the **Security** tab of the [Nyxara repository](https://github.com).
+2. Click **Report a vulnerability** (or contact **Aciseus** directly on Discord at `@aciseus` if private reporting is unavailable).
+3. Include the Nyxara version you are using, what can go wrong, and step-by-step instructions to reproduce the issue.
+4. **Do not attach copyrighted game files.**
+
+## Out of Scope
+
+* **Malicious mods:** A mod that contains malware or unwanted behavior is not a vulnerability in Nyxara itself. Please report malicious mods directly to the site or creator you downloaded them from.
