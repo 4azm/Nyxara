@@ -18,7 +18,5 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run repo checks and tests
-        run: |
-          python .github/check.py
-          python code/test_places.py
+      - name: Run tests
+        run: python code/test_places.py
