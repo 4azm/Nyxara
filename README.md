@@ -1,6 +1,6 @@
 <p align="center"><img src="logo.png" alt="Nyxara" width="160"></p>
 
-# Nyxara
+# <img src="logo.png" width="36" height="36" align="absmiddle" alt="Nyxara Logo" /> Nyxara
 
 A Multi-Purpose Modding Tool for Grand Theft Auto VI.
 
