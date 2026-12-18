@@ -2,15 +2,14 @@
 
 # Nyxara
 
-A mod manager for GTA VI on Windows. Install mods, put them in the right place, switch them on and off, and look inside the
-game's files.
+A Multi-Purpose Modding Tool for Grand Theft Auto VI.
 
 > Nyxara is a fan project. It is not made by, endorsed by or connected to Rockstar Games or Take-Two Interactive. Grand Theft
 > Auto is their trademark. Nyxara contains no game files and does not provide the game. Use mods offline only.
 
 ## Download
 
-1. Download [Nyxara.exe](https://github.com/4azm/Nyxara-Mod-Manager/releases/latest/download/Nyxara.exe).
+1. Download [Nyxara.exe](https://github.com/4azm/Nyxara/releases/latest/download/Nyxara.exe).
 2. Double-click it.
 
 That is all. There is nothing to install, no other file to download and no command to run. It needs 64-bit Windows 10 or 11.
@@ -35,7 +34,7 @@ English, Spanish and Russian. [The guide](docs/guide.md) explains each part.
 ## Known limits
 
 - This version has been tested with made-up game files, not yet with a full copy of the game. If something does not work,
-  please [open an issue](https://github.com/4azm/Nyxara-Mod-Manager/issues/new/choose).
+  please [open an issue](https://github.com/4azm/Nyxara/issues/new/choose).
 - The map does not show roads and paths, grass, or the insides of buildings yet.
 - Animations and cutscene clips can be listed, not played. Shaders can be read as bytes, not as code.
 
