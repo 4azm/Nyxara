@@ -1,4 +1,4 @@
-Copyright © 2026 Aciseus (github.com/Aciseus). All Rights Reserved.
+<img src="logo.png" width="20" height="20" align="absmiddle" alt="Nyxara Logo" /> Copyright © 2026 Aciseus (https://github.com). All Rights Reserved.
 
 1. Ownership: This software and its source code are the sole property of
 Aciseus (github.com/Aciseus / Discord: @aciseus) ("the Copyright Holder").
