@@ -1,0 +1,1826 @@
+﻿English,Spanish,Russian
+Browse,Explorar,Каталог
+Search mods,Buscar mods,Поиск модов
+Refresh,Actualizar,Обновить список
+Clear,Borrar,Очистить
+Install,Instalar,Установить
+Installed,Instalado,Установлено
+by {a},de {a},автор {a}
+Category,Categoría,Категория
+Type,Tipo,Тип
+Size,Tamaño,Размер
+Downloads,Descargas,Загрузки
+Version,Versión,Версия
+Version {a},Versión {a},Версия {a}
+Version {a} by {b},Versión {a} de {b},"Версия {a}, автор {b}"
+Version {a} is out,Ya salió la versión {a},Вышла версия {a}
+Version {a} is ready,La versión {a} está lista,Версия {a} готова
+Updated,Actualizado,Обновлено
+Uninstall,Desinstalar,Удалить
+Update,Actualizar,Обновить
+Conflicts,Conflictos,Конфликты
+Two mods that change the same file can’t both win. Pick what you want to keep.,"Si dos mods cambian el mismo archivo, solo uno puede ganar. Elige qué quieres conservar.","Если два мода меняют один файл, победит только один. Выберите, что оставить."
+Check again,Comprobar de nuevo,Проверить ещё раз
+Needs a decision,Falta decidir,Нужно решение
+Nothing left to decide.,No queda nada por decidir.,Решать больше нечего.
+Not compatible,No compatibles,Несовместимо
+Everything fits your game version.,Todo encaja con tu versión del juego.,Всё подходит к вашей версии игры.
+Settled,Resueltos,Решено
+No mods share a file.,Ningún mod comparte archivos.,Общих файлов у модов нет.
+Use all,Usar todo,Взять всё
+Or pick line by line,O elige línea por línea,Или выберите построчно
+Look for an update,Buscar una actualización,Найти обновление
+Change load order,Cambiar el orden de carga,Изменить порядок загрузки
+Nothing to see here. Your mods fit together.,No hay nada que ver aquí. Tus mods encajan entre sí.,Здесь пусто. Ваши моды совместимы друг с другом.
+Mods,Mods,Моды
+Launch with mods,Iniciar con mods,Запустить с модами
+Launch without mods,Iniciar sin mods,Запустить без модов
+Open game folder,Abrir la carpeta del juego,Открыть папку игры
+"Drag in a .zip, .7z, .rar or folder. Nyxara checks it for conflicts before it touches your game.","Arrastra un .zip, .7z, .rar o una carpeta. Nyxara busca conflictos antes de tocar tu juego.","Перетащите сюда .zip, .7z, .rar или папку. Nyxara проверит конфликты, прежде чем трогать игру."
+Add mod,Añadir mod,Добавить мод
+Browse mods,Explorar mods,Каталог модов
+Change the order,Cambiar el orden,Изменить порядок
+Drag a mod. Lower ones win.,Arrastra un mod. Gana el que está más abajo.,"Перетащите мод. Побеждает тот, что ниже."
+Turn on or off,Activar o desactivar,Включить или выключить
+Works on the selected mod.,Se aplica al mod seleccionado.,Действует на выбранный мод.
+Works on the selected mod,Se aplica al mod seleccionado,Действует на выбранный мод
+Space,Espacio,Пробел
+Search your mods,Buscar en tus mods,Поиск по вашим модам
+Jumps to the search box.,Salta al cuadro de búsqueda.,Переход в строку поиска.
+Jumps to the search box,Salta al cuadro de búsqueda,Переход в строку поиска
+{n} of {m} mod(s) on,{n} de {m} mods activados,Включено модов: {n} из {m}
+{n} error(s),{n} {n:error|errores},{n} {n:ошибка|ошибки|ошибок}
+{n} warning(s),{n} {n:aviso|avisos},{n} {n:предупреждение|предупреждения|предупреждений}
+Where is your game?,¿Dónde está tu juego?,Где находится игра?
+Set this up once. You can change it later in Settings.,Configúralo una vez. Puedes cambiarlo después en Ajustes.,Настройте один раз. Позже это можно изменить в настройках.
+Nyxara looks inside it and fills in everything below.,Nyxara mira dentro y rellena todo lo de abajo.,Nyxara посмотрит внутрь и заполнит всё ниже.
+Choose main folder,Elegir carpeta principal,Выбрать главную папку
+Automatic Search,Búsqueda automática,Автопоиск
+Choose another,Elegir otra,Выбрать другую
+Game folder,Carpeta del juego,Папка игры
+The folder with game_scarlett_master.exe in it.,La carpeta que contiene game_scarlett_master.exe.,"Папка, в которой лежит game_scarlett_master.exe."
+Change,Cambiar,Изменить
+Choose,Elegir,Выбрать
+Other folder,Otra carpeta,Другая папка
+Launcher folder,Carpeta del lanzador,Папка лаунчера
+"The folder with the program that runs the game, such as Foxhound.exe, victory.exe, darner.exe, larp.exe or vodka.exe.","La carpeta del programa que ejecuta el juego, como Foxhound.exe, victory.exe, darner.exe, larp.exe o vodka.exe.","Папка программы, которая запускает игру: Foxhound.exe, victory.exe, darner.exe, larp.exe или vodka.exe."
+Mods folder,Carpeta de mods,Папка модов
+"The folder with ViceHook.dll in it, or the one your launcher loads mods from.","La carpeta que contiene ViceHook.dll, o la que usa tu lanzador para cargar mods.","Папка, где лежит ViceHook.dll, или та, откуда лаунчер загружает моды."
+Game,Juego,Игра
+Open folder,Abrir carpeta,Открыть папку
+Open folders,Abrir carpetas,Открыть папки
+Change folder,Cambiar carpeta,Изменить папку
+Health,Estado,Состояние
+Game files,Archivos del juego,Файлы игры
+Launcher,Lanzador,Лаунчер
+Mod support,Soporte de mods,Поддержка модов
+Free space,Espacio libre,Свободное место
+Launcher cache,Caché del lanzador,Кэш лаунчера
+When the game starts,Al iniciar el juego,При запуске игры
+Hold scripts back after a game update,Retener los scripts tras una actualización del juego,Придерживать скрипты после обновления игры
+Until you mark them as working,Hasta que los marques como que funcionan,Пока вы не отметите их рабочими
+Borderless window,Ventana sin bordes,Окно без рамки
+Makes switching apps easier,Facilita cambiar entre aplicaciones,Удобнее переключаться между программами
+Put mods away after playing,Guardar los mods después de jugar,Убирать моды после игры
+Takes them out of the game when you close it,Los saca del juego cuando lo cierras,"Убирает их из игры, когда вы её закрываете"
+Close Nyxara after launch,Cerrar Nyxara tras iniciar,Закрывать Nyxara после запуска
+It goes to the tray and stays ready,Pasa a la bandeja y sigue lista,Сворачивается в трей и остаётся наготове
+Files added by hand,Archivos añadidos a mano,"Файлы, добавленные вручную"
+Look again,Volver a mirar,Проверить снова
+Every file in your game and mods folder is either the game’s own or was put there by Nyxara.,Todos los archivos de tu juego y de la carpeta de mods son del propio juego o los puso Nyxara.,Все файлы в папках игры и модов принадлежат игре или добавлены Nyxara.
+Add to Nyxara,Añadir a Nyxara,Добавить в Nyxara
+Move out,Sacar,Убрать
+Leave it,Dejarlo,Оставить
+Backups of the game program,Copias del programa del juego,Копии программы игры
+Back up now,Hacer copia ahora,Сделать копию
+Nyxara copies the game program here before an update replaces it. You can also make a copy now.,Nyxara guarda aquí el programa del juego antes de que una actualización lo reemplace. También puedes hacer una copia ahora.,"Nyxara сохраняет здесь программу игры до того, как её заменит обновление. Копию можно сделать и сейчас."
+Restore,Restaurar,Восстановить
+Ready to install,Listo para instalar,Готово к установке
+Here's what Nyxara will do.,Esto es lo que hará Nyxara.,Вот что сделает Nyxara.
+The game is running. Close it before you install.,El juego está abierto. Ciérralo antes de instalar.,Игра запущена. Закройте её перед установкой.
+Stop game,Detener el juego,Остановить игру
+Files already there,Archivos que ya existen,"Файлы, которые уже есть"
+Keep,Conservar,Оставить
+Replace,Reemplazar,Заменить
+Not installed,No se instalan,Не устанавливаются
+Cancel,Cancelar,Отмена
+See the mod page,Ver la página del mod,Страница мода
+Hide,Ocultar,Скрыть
+Stop,Detener,Остановить
+You can hide this. It keeps going.,Puedes ocultar esto. Seguirá en marcha.,Окно можно скрыть. Установка продолжится.
+See my mods,Ver mis mods,Мои моды
+Close,Cerrar,Закрыть
+Auto-sort,Ordenar,Упорядочить
+Open mods folder,Abrir la carpeta de mods,Открыть папку модов
+Update all mods,Actualizar todos los mods,Обновить все моды
+Make a mod,Crear un mod,Создать мод
+Find a broken mod,Encontrar un mod que falla,Найти сбойный мод
+Find the broken mod,Encontrar el mod que falla,Найти сбойный мод
+Undo the last deploy,Deshacer la última aplicación,Отменить последнее применение
+Take mods out of the game,Sacar los mods del juego,Убрать моды из игры
+Remove all mods,Eliminar todos los mods,Удалить все моды
+Order,Orden,Порядок
+On,Activado,Вкл.
+Off,Desactivado,Выкл.
+Mod,Mod,Мод
+Status,Estado,Статус
+"Drag a file in here, or find something new.",Arrastra un archivo aquí o busca algo nuevo.,Перетащите файл сюда или найдите что-нибудь новое.
+No mods match.,Ningún mod coincide.,Подходящих модов нет.
+Show all mods,Mostrar todos los mods,Показать все моды
+What it changes,Qué cambia,Что он меняет
+Resolve conflict,Resolver conflicto,Решить конфликт
+Mod page,Página del mod,Страница мода
+More,Más,Ещё
+Logs,Registros,Журналы
+Open logs folder,Abrir carpeta de registros,Открыть папку журналов
+Make a report,Crear un informe,Создать отчёт
+Search this log,Buscar en este registro,Поиск в журнале
+Problems only,Solo problemas,Только проблемы
+Copy,Copiar,Копировать
+Which mod is it?,¿Qué mod es?,Какой мод виноват?
+Reading the logs of the game and of Windows,Leyendo los registros del juego y de Windows,Чтение журналов игры и Windows
+The last mod in the game’s log is,El último mod en el registro del juego es,Последний мод в журнале игры:
+"That is a hint, not proof.","Es una pista, no una prueba.","Это подсказка, а не доказательство."
+The logs don’t point to a mod. Nyxara can find it by switching half of your mods off at a time.,Los registros no señalan ningún mod. Nyxara puede encontrarlo desactivando la mitad de tus mods cada vez.,"Журналы не указывают на мод. Nyxara может найти его, каждый раз отключая половину модов."
+Read again,Leer de nuevo,Прочитать заново
+What Windows noted,Lo que anotó Windows,Что записала Windows
+Windows has no crash of the game on record.,Windows no tiene registrado ningún fallo del juego.,В журнале Windows нет сбоев игры.
+What the game and its loaders wrote,Lo que escribieron el juego y sus cargadores,Что записали игра и загрузчики
+No log files were found in your game folder.,No se encontraron registros en la carpeta del juego.,В папке игры журналы не найдены.
+Undo,Deshacer,Отменить
+Profiles,Perfiles,Профили
+"Each profile keeps its own mods switched on, in its own order.",Cada perfil guarda qué mods están activados y en qué orden.,У каждого профиля свои включённые моды и свой порядок.
+Import file,Importar archivo,Импорт файла
+New profile,Nuevo perfil,Новый профиль
+Got a code from a friend?,¿Un amigo te pasó un código?,Друг прислал код?
+Paste it and Nyxara downloads their mods and sets the same load order.,Pégalo y Nyxara descargará sus mods y pondrá el mismo orden de carga.,"Вставьте его, и Nyxara скачает моды друга и задаст тот же порядок загрузки."
+Get profile,Obtener perfil,Получить профиль
+Profile name,Nombre del perfil,Название профиля
+Photo mode,Modo foto,Фоторежим
+Start with,Empezar con,Начать с
+Create,Crear,Создать
+Change picture,Cambiar imagen,Сменить картинку
+Remove picture,Quitar imagen,Убрать картинку
+In use,En uso,Используется
+Use this profile,Usar este perfil,Использовать профиль
+Settings,Ajustes,Настройки
+Open,Abrir,Открыть
+RPF Manager,Gestor RPF,Менеджер RPF
+Rename,Cambiar nombre,Переименовать
+Duplicate,Duplicar,Дублировать
+Share with a code,Compartir con un código,Поделиться кодом
+Manage profiles,Gestionar perfiles,Управление профилями
+Library,Biblioteca,Библиотека
+Tools,Herramientas,Инструменты
+Before you start modding,Antes de empezar con los mods,Прежде чем ставить моды
+Nyxara changes how your game runs. Please read this first.,Nyxara cambia el funcionamiento de tu juego. Lee esto primero.,Nyxara меняет работу игры. Сначала прочитайте это.
+Not connected to Rockstar Games,Sin relación con Rockstar Games,Не связано с Rockstar Games
+"Nyxara is an unofficial fan project. It is not made by, endorsed by or connected to Rockstar Games or Take-Two Interactive. Grand Theft Auto is their trademark. Nyxara contains no game files and does not provide the game.","Nyxara es un proyecto no oficial hecho por fans. No está creado ni respaldado por Rockstar Games o Take-Two Interactive, ni tiene relación con ellos. Grand Theft Auto es su marca. Nyxara no contiene archivos del juego ni proporciona el juego.",Nyxara — неофициальный фанатский проект. Он не создан и не одобрен Rockstar Games или Take-Two Interactive и никак с ними не связан. Grand Theft Auto — их товарный знак. Nyxara не содержит файлов игры и не предоставляет игру.
+You mod at your own risk,Usas mods bajo tu propia responsabilidad,Вы используете моды на свой риск
+"Mods can crash the game, damage saves or cause other problems. Nyxara is provided as it is, without any warranty. As far as the law allows, its author is not responsible for what happens to your game, saves, account or computer.","Los mods pueden cerrar el juego, dañar partidas o causar otros problemas. Nyxara se ofrece tal cual, sin garantía alguna. Hasta donde lo permita la ley, su autor no se hace responsable de lo que ocurra con tu juego, tus partidas, tu cuenta o tu ordenador.","Моды могут вызвать сбой игры, повредить сохранения или создать другие проблемы. Nyxara предоставляется «как есть», без каких-либо гарантий. Насколько это допускает закон, автор не отвечает за то, что случится с вашей игрой, сохранениями, аккаунтом или компьютером."
+Mods are made by other people,Los mods los hacen otras personas,Моды делают другие люди
+"Nyxara's author does not make or control them. A plugin can do anything on your computer that you can. Nyxara's safety check is a help, not a guarantee, so only install mods from people you trust.","El autor de Nyxara no los crea ni los controla. Un plugin puede hacer en tu ordenador todo lo que puedes hacer tú. La comprobación de seguridad de Nyxara es una ayuda, no una garantía, así que instala solo mods de gente en quien confíes.","Автор Nyxara не создаёт и не контролирует их. Плагин может сделать на вашем компьютере всё, что можете вы. Проверка безопасности Nyxara помогает, но ничего не гарантирует, поэтому ставьте моды только от тех, кому доверяете."
+Story mode only,Solo modo historia,Только сюжетный режим
+"Never use mods online. Rockstar Games can suspend or ban accounts. Use your own copy of the game, follow its licence terms, and keep copies of your saves.","Nunca uses mods en línea. Rockstar Games puede suspender o prohibir cuentas. Usa tu propia copia del juego, respeta los términos de su licencia y guarda copias de tus partidas.","Никогда не используйте моды в сети. Rockstar Games может заблокировать аккаунт. Используйте собственную копию игры, соблюдайте условия лицензии и храните копии сохранений."
+I’ve read this and I accept the risk of modding my game.,He leído esto y acepto el riesgo de usar mods en mi juego.,Я прочитал(а) это и принимаю риск использования модов.
+Agree and continue,Aceptar y continuar,Принять и продолжить
+Quit,Salir,Выйти
+Minimise,Minimizar,Свернуть
+Maximise,Maximizar,Развернуть
+Find a setting,Buscar un ajuste,Найти настройку
+Apply Default Settings,Aplicar ajustes predeterminados,Настройки по умолчанию
+Apply Recommended Settings,Aplicar ajustes recomendados,Рекомендуемые настройки
+General,General,Общие
+Open Nyxara when Windows starts,Abrir Nyxara al iniciar Windows,Открывать Nyxara при запуске Windows
+Runs quietly in the tray,Se queda en la bandeja sin molestar,Тихо работает в трее
+Keep running in the tray,Seguir en la bandeja,Оставаться в трее
+Closing the window leaves Nyxara ready in the background,"Al cerrar la ventana, Nyxara sigue lista en segundo plano",После закрытия окна Nyxara остаётся в фоне
+Show the disclaimer every time,Mostrar el aviso cada vez,Показывать предупреждение каждый раз
+The page you see when Nyxara opens,La página que ves al abrir Nyxara,"Страница, которую вы видите при открытии Nyxara"
+Appearance,Apariencia,Внешний вид
+Theme,Tema,Тема
+Changes the whole app straight away.,Cambia toda la aplicación al momento.,Сразу меняет всё приложение.
+Black and white,Blanco y negro,Чёрно-белая
+Daylight,Luz de día,Дневная
+True black,Negro puro,Чистый чёрный
+Vice,Vice,Vice
+Sunset,Atardecer,Закат
+Ocean,Océano,Океан
+Lagoon,Laguna,Лагуна
+Forest,Bosque,Лес
+Crimson,Carmesí,Багровая
+Lavender,Lavanda,Лаванда
+Gold,Oro,Золото
+Slate,Pizarra,Сланец
+Your colour,Tu color,Свой цвет
+Pick any colour to build your own theme,Elige un color para crear tu propio tema,Выберите любой цвет для своей темы
+Soft gradients,Degradados suaves,Мягкие градиенты
+Faded light behind the app and on cards,Luz tenue detrás de la aplicación y en las tarjetas,Мягкий свет за приложением и на карточках
+List size,Tamaño de las listas,Размер списков
+Compact fits more mods on screen,Compacto muestra más mods en pantalla,В компактном виде на экране больше модов
+Text size,Tamaño del texto,Размер текста
+Makes the whole app smaller or larger,Hace toda la aplicación más pequeña o más grande,Уменьшает или увеличивает всё приложение
+Show cover art,Mostrar portadas,Показывать обложки
+Pictures next to each mod,Imágenes junto a cada mod,Картинки рядом с модами
+Smooth scrolling,Desplazamiento suave,Плавная прокрутка
+Lists glide to a stop,Las listas se detienen poco a poco,Списки плавно останавливаются
+Reduce motion,Reducir movimiento,Меньше движения
+Turns off most animations,Desactiva casi todas las animaciones,Отключает большинство анимаций
+Language,Idioma,Язык
+Choose the language Nyxara uses. It changes straight away.,Elige el idioma de Nyxara. Cambia al momento.,Выберите язык Nyxara. Он сменится сразу.
+Use my system language,Usar el idioma del sistema,Как в системе
+Game folders,Carpetas del juego,Папки игры
+"Where your game is, where Nyxara puts your mods, and what starts the game.","Dónde está tu juego, dónde pone Nyxara tus mods y qué inicia el juego.","Где находится игра, куда Nyxara кладёт моды и что запускает игру."
+Edit folders,Editar carpetas,Изменить папки
+Performance,Rendimiento,Производительность
+Your PC,Tu PC,Ваш ПК
+Hardware acceleration,Aceleración por hardware,Аппаратное ускорение
+Uses your graphics card to draw the app,Usa tu tarjeta gráfica para dibujar la aplicación,Приложение рисует видеокарта
+Processor threads,Hilos del procesador,Потоки процессора
+Used for scanning archives and checking conflicts,Se usan para leer archivos y buscar conflictos,Для чтения архивов и поиска конфликтов
+Memory for indexing,Memoria para indexar,Память для индексации
+More makes big archives faster to search,Con más memoria se busca más rápido en archivos grandes,"Чем больше, тем быстрее поиск в больших архивах"
+Preview quality,Calidad de la vista previa,Качество предпросмотра
+For textures and models in the RPF Manager,Para texturas y modelos en el Gestor RPF,Для текстур и моделей в менеджере RPF
+Put new mods into the game straight away,Poner los mods nuevos en el juego al momento,Сразу добавлять новые моды в игру
+Otherwise they wait until you press Deploy,"Si no, esperan hasta que pulses Aplicar","Иначе они ждут, пока вы не нажмёте «Применить»"
+Check new mods for conflicts,Buscar conflictos en los mods nuevos,Проверять новые моды на конфликты
+Looks for files that two mods both change,Busca archivos que cambian dos mods a la vez,"Ищет файлы, которые меняют сразу два мода"
+Sort new mods automatically,Ordenar los mods nuevos automáticamente,Упорядочивать новые моды автоматически
+Puts each one where it works best,Pone cada uno donde mejor funciona,"Ставит каждый туда, где он лучше работает"
+Update mods,Actualizar mods,Обновление модов
+Choose how updates are handled,Elige qué hacer con las actualizaciones,"Выберите, как поступать с обновлениями"
+Save games for each profile,Partidas para cada perfil,Сохранения для каждого профиля
+Every profile gets its own saves,Cada perfil tiene sus propias partidas,У каждого профиля свои сохранения
+Where your mods are kept,Dónde se guardan tus mods,Где хранятся ваши моды
+Move,Mover,Переместить
+Run in a window,Ejecutar en ventana,Запускать в окне
+The game does not fill the screen,El juego no ocupa toda la pantalla,Игра не занимает весь экран
+Start without BattlEye,Iniciar sin BattlEye,Запускать без BattlEye
+For single-player mods that need it,Para mods de un jugador que lo necesiten,"Для одиночных модов, которым это нужно"
+Console type,Tipo de consola,Тип консоли
+Which Xbox your launcher acts as,Qué Xbox imita tu lanzador,Какую Xbox изображает лаунчер
+Game versions to keep,Versiones del juego que se guardan,Сколько версий игры хранить
+"Copies of the game program, made before it changes","Copias del programa del juego, hechas antes de que cambie","Копии программы игры, сделанные до её изменения"
+Open game page,Abrir la página Juego,Открыть страницу игры
+Downloads at once,Descargas a la vez,Одновременных загрузок
+More can slow down other things on your network,Más descargas pueden ralentizar el resto de tu red,Большее число может замедлить остальную сеть
+Speed limit,Límite de velocidad,Ограничение скорости
+Leaves room for everyone else,Deja espacio para los demás,Оставляет канал для остальных
+Keep downloaded files,Conservar los archivos descargados,Сохранять скачанные файлы
+Lets you reinstall a mod without the internet,Permite reinstalar un mod sin internet,Мод можно переустановить без интернета
+Where your browser saves files,Dónde guarda los archivos tu navegador,Куда браузер сохраняет файлы
+Notifications,Notificaciones,Уведомления
+Show notifications,Mostrar notificaciones,Показывать уведомления
+Warnings and anything you can undo always show,Los avisos y lo que puedes deshacer se muestran siempre,"Предупреждения и то, что можно отменить, видны всегда"
+Position,Posición,Расположение
+Where they appear,Dónde aparecen,Где они появляются
+How long they stay,Cuánto duran,Сколько они видны
+Hold the pointer over one to keep it open,Deja el puntero encima para que no se cierre,"Наведите указатель, чтобы уведомление не закрылось"
+Play a sound,Reproducir un sonido,Воспроизводить звук
+A quiet tick when something finishes,Un clic suave cuando algo termina,"Тихий щелчок, когда что-то завершено"
+Test,Prueba,Проверка
+See how they look,Mira cómo se ven,"Посмотрите, как они выглядят"
+Show one,Mostrar una,Показать
+Privacy,Privacidad,Конфиденциальность
+Crash reports stay on this PC,Los informes de fallos se quedan en este PC,Отчёты о сбоях остаются на этом ПК
+Nyxara never sends them. You choose who gets one.,Nyxara nunca los envía. Tú decides quién recibe uno.,"Nyxara никогда их не отправляет. Вы решаете, кому их дать."
+Nothing is counted,No se cuenta nada,Ничего не подсчитывается
+Nyxara does not track what you do. It only contacts GitHub and the mod sites.,Nyxara no registra lo que haces. Solo se conecta con GitHub y los sitios de mods.,Nyxara не следит за вашими действиями. Она обращается только к GitHub и сайтам модов.
+Open data folder,Abrir carpeta de datos,Открыть папку данных
+Show my name on shared profiles,Mostrar mi nombre en los perfiles compartidos,Показывать моё имя в общих профилях
+Friends see who made the code,Tus amigos ven quién creó el código,"Друзья видят, кто создал код"
+Shortcuts,Atajos,Сочетания клавиш
+Turn a mod on or off,Activar o desactivar un mod,Включить или выключить мод
+Move a mod,Mover un mod,Переместить мод
+Focus its handle first,Selecciona antes su tirador,Сначала выделите его ручку
+Up,Arriba,Вверх
+Down,Abajo,Вниз
+Close a window or menu,Cerrar una ventana o un menú,Закрыть окно или меню
+Works everywhere,Funciona en todas partes,Работает везде
+Updates,Actualizaciones,Обновления
+Check for updates,Buscar actualizaciones,Проверить обновления
+Version type,Tipo de versión,Тип версии
+"Preview gets new features early, with more bugs","Las versiones preliminares traen antes las novedades, con más errores","В предварительных новинки раньше, но и ошибок больше"
+Other versions,Otras versiones,Другие версии
+Go back to an earlier version of Nyxara,Volver a una versión anterior de Nyxara,Вернуться к прежней версии Nyxara
+Created by,Creado por,Автор:
+Disclaimer,Aviso legal,Предупреждение
+Nyxara is not connected to Rockstar Games or Take-Two Interactive,Nyxara no tiene relación con Rockstar Games ni Take-Two Interactive,Nyxara не связана с Rockstar Games и Take-Two Interactive
+Read it,Leerlo,Прочитать
+Licence,Licencia,Лицензия
+"Proprietary. You can contribute to the official repository, but not sell or redistribute the code.","Propietaria. Puedes contribuir al repositorio oficial, pero no vender ni redistribuir el código.","Проприетарная. Можно вносить вклад в официальный репозиторий, но нельзя продавать или распространять код."
+View,Ver,Показать
+Community,Comunidad,Сообщество
+Get help and follow development,Consigue ayuda y sigue el desarrollo,Помощь и новости разработки
+No setting matches. Try another word.,Ningún ajuste coincide. Prueba otra palabra.,Такой настройки нет. Попробуйте другое слово.
+Changes save as you make them,Los cambios se guardan al momento,Изменения сохраняются сразу
+January,enero,января
+February,febrero,февраля
+March,marzo,марта
+April,abril,апреля
+May,mayo,мая
+June,junio,июня
+July,julio,июля
+August,agosto,августа
+September,septiembre,сентября
+October,octubre,октября
+November,noviembre,ноября
+December,diciembre,декабря
+"{n} {A:January,February,March,April,May,June,July,August,September,October,November,December} {m}",{n} de {A} de {m},{n} {A} {m} г.
+Installed on {A},Instalado el {A},Установлен {A}
+"Today, {a}","Hoy, {a}","Сегодня, {a}"
+"Yesterday, {a}","Ayer, {a}","Вчера, {a}"
+"{A:Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday}, {a}","{A}, {a}","{A}, {a}"
+Monday,Lunes,Понедельник
+Tuesday,Martes,Вторник
+Wednesday,Miércoles,Среда
+Thursday,Jueves,Четверг
+Friday,Viernes,Пятница
+Saturday,Sábado,Суббота
+Sunday,Domingo,Воскресенье
+today,hoy,сегодня
+yesterday,ayer,вчера
+on Monday,el lunes,в понедельник
+on Tuesday,el martes,во вторник
+on Wednesday,el miércoles,в среду
+on Thursday,el jueves,в четверг
+on Friday,el viernes,в пятницу
+on Saturday,el sábado,в субботу
+on Sunday,el domingo,в воскресенье
+on {A},el {A},{A}
+Your changes are saved,Tus cambios están guardados,Изменения сохранены
+Deploy to use them in the game.,Aplica los cambios para usarlos en el juego.,"Примените изменения, чтобы они появились в игре."
+Deploy to use it in the game.,Aplica los cambios para usarlo en el juego.,"Примените изменения, чтобы он появился в игре."
+Deploy to use this in the game.,Aplica los cambios para que se note en el juego.,"Примените изменения, чтобы это сработало в игре."
+Deploy to take [it|them] out of the game.,Aplica los cambios para sacarlo del juego.,"Примените изменения, чтобы убрать из игры."
+Deploy to put it into the game.,Aplica los cambios para ponerlo en el juego.,"Примените изменения, чтобы добавить в игру."
+Deploy to load its mods in the game.,Aplica los cambios para cargar sus mods en el juego.,"Примените изменения, чтобы загрузить его моды в игру."
+Deploy,Aplicar,Применить
+Deployed,Aplicado,Применено
+Deploying,Aplicando,Применение
+Deploy {n} change(s),Aplicar {n} {n:cambio|cambios},Применить: {n} {n:изменение|изменения|изменений}
+Deploy {n} change(s)?,¿Aplicar {n} {n:cambio|cambios}?,Применить {n} {n:изменение|изменения|изменений}?
+{n} change(s) deployed,{n} {n:cambio aplicado|cambios aplicados},Применено: {n} {n:изменение|изменения|изменений}
+All,Todos,Все
+All {n},Todos {n},Все {n}
+{a} is installed,{a} se ha instalado,{a}: установлено
+{a} is updated,{a} se ha actualizado,{a}: обновлено
+{a} is ready,{a} está listo,{a}: готово
+{a} is on,{a} está activado,{a}: включено
+{a} is off,{a} está desactivado,{a}: выключено
+{a} moved,{a} se ha movido,{a}: перемещено
+{a} uninstalled,{a} desinstalado,{a}: удалено
+{a} created,{a} creado,{a}: создано
+{a} deleted,{a} eliminado,{a}: удалено
+{a} is back,{a} ha vuelto,{a}: восстановлено
+{a} imported,{a} importado,{a}: импортировано
+{a} selected,{a} seleccionada,{a}: выбрано
+{a} wins now,Ahora gana {a},Теперь побеждает {a}
+{a} is up to date,{a} está al día,{a}: обновлений нет
+{a} had already finished installing,{a} ya había terminado de instalarse,{a}: установка уже завершилась
+{a} needs something else,{a} necesita algo más,{a}: нужно кое-что ещё
+{a} wasn’t installed,{a} no se instaló,{a}: не установлено
+It changes files inside the game’s archives.,Cambia archivos dentro de los paquetes del juego.,Он меняет файлы внутри архивов игры.
+You find it in the RPF Manager.,Lo encontrarás en el Gestor RPF.,Он находится в менеджере RPF.
+"You find it in the RPF Manager, under Your mod.","Lo encontrarás en el Gestor RPF, en Tu mod.","Он находится в менеджере RPF, в разделе «Ваш мод»."
+Check these files first,Revisa antes estos archivos,Сначала проверьте эти файлы
+The safety check found something in {a}.,La comprobación de seguridad encontró algo en {a}.,Проверка безопасности что-то нашла в {a}.
+This can be harmless.,Puede ser inofensivo.,Это может быть безвредно.
+Put it into the game,Ponerlo en el juego,Добавить в игру
+Turn it off,Desactivarlo,Выключить
+"Choose your game folder, then deploy.",Elige la carpeta del juego y después aplica los cambios.,"Выберите папку игры, затем примените изменения."
+This mod is switched off.,Este mod está desactivado.,Этот мод выключен.
+{n} file(s) shared with another mod,{n} {n:archivo compartido|archivos compartidos} con otro mod,{n} {n:файл|файла|файлов} есть и в другом моде
+Open Conflicts to choose which version is used.,Abre Conflictos para elegir qué versión se usa.,"Откройте «Конфликты», чтобы выбрать версию."
+"Every file is in place, checked.",Todos los archivos están en su sitio y comprobados.,Все файлы на месте и проверены.
+Get ViceHook,Obtener ViceHook,Получить ViceHook
+Get ViceHook from its GitHub page and install it now?,¿Obtener ViceHook desde su página de GitHub e instalarlo ahora?,Скачать ViceHook с его страницы GitHub и установить?
+Get it,Obtenerlo,Получить
+Get it from ViceHook’s GitHub page now?,¿Obtenerlo ahora desde la página de GitHub de ViceHook?,Скачать его со страницы ViceHook на GitHub?
+Choose it,Elegirlo,Выбрать
+Choose that program now?,¿Elegir ese programa ahora?,Выбрать эту программу сейчас?
+Open Microsoft’s download for it?,¿Abrir la descarga de Microsoft?,Открыть загрузку на сайте Microsoft?
+Not now,Ahora no,Не сейчас
+Check your folders,Revisa tus carpetas,Проверьте папки
+Open its page,Abrir su página,Открыть страницу
+OK,Aceptar,ОК
+Show details,Ver detalles,Подробности
+Start without mods,Iniciar sin mods,Запустить без модов
+The game was closed,El juego se cerró,Игра закрыта
+Windows protects this folder,Windows protege esta carpeta,Windows защищает эту папку
+Restart as administrator,Reiniciar como administrador,Перезапустить от администратора
+That didn’t work,No ha funcionado,Не получилось
+That didn't work,No ha funcionado,Не получилось
+Change undone,Cambio deshecho,Изменение отменено
+Turn off {a}?,¿Desactivar {a}?,Выключить {a}?
+Turn off,Desactivar,Выключить
+Turn on,Activar,Включить
+{a} [needs|need] it to work.,{a} lo necesita para funcionar.,Без него не работает: {a}.
+Uninstall {a}?,¿Desinstalar {a}?,Удалить {a}?
+Remove all {n} mod(s)?,¿Eliminar {n} {n:mod|mods}?,Удалить {n} {n:мод|мода|модов}?
+Remove all,Eliminar todos,Удалить все
+This deletes the mod and its settings from all your profiles.,Se eliminan el mod y sus ajustes de todos tus perfiles.,Мод и его настройки удаляются из всех профилей.
+This deletes every mod and its settings from all your profiles.,Se eliminan todos los mods y sus ajustes de todos tus perfiles.,Все моды и их настройки удаляются из всех профилей.
+Your saves aren’t touched.,Tus partidas no se tocan.,Сохранения не затрагиваются.
+All mods removed,Todos los mods eliminados,Все моды удалены
+Back in your list,De nuevo en tu lista,Снова в списке
+Nyxara puts mods into the game once it knows your game folder.,Nyxara pondrá los mods en el juego cuando sepa dónde está.,"Nyxara добавит моды в игру, когда узнает её папку."
+Your mods are kept until then.,Hasta entonces se guardan tus mods.,До тех пор моды хранятся здесь.
+Choose folders,Elegir carpetas,Выбрать папки
+Close the game first,Cierra antes el juego,Сначала закройте игру
+Close the game first.,Cierra antes el juego.,Сначала закройте игру.
+Nothing to deploy,No hay nada que aplicar,Применять нечего
+The game already matches this profile.,El juego ya coincide con este perfil.,Игра уже соответствует этому профилю.
+This has to be fixed first,Hay que arreglar esto primero,Сначала нужно исправить это
+Show the mod,Mostrar el mod,Показать мод
+"Files that were replaced are kept, so you can go back.","Los archivos reemplazados se guardan, así que puedes volver atrás.","Заменённые файлы сохранены, можно вернуться назад."
+Back to how it was before,Todo vuelve a estar como antes,Всё как было раньше
+The last deploy was undone.,Se deshizo la última aplicación.,Последнее применение отменено.
+Nyxara keeps a copy of every game file it replaces.,Nyxara guarda una copia de cada archivo del juego que reemplaza.,Nyxara хранит копию каждого заменённого файла игры.
+{a} is still in conflict.,{a} sigue en conflicto.,{a}: конфликт ещё не решён.
+The mod that loads later wins.,Gana el mod que carga después.,"Побеждает мод, который загружается позже."
+And {n} more,Y {n} más,И ещё {n}
+New,Nuevo,Новый
+Removed,Eliminado,Удалён
+Changed,Cambiado,Изменён
+{n} file(s),{n} {n:archivo|archivos},{n} {n:файл|файла|файлов}
+{n} mod(s),{n} {n:mod|mods},{n} {n:мод|мода|модов}
+{n} mod(s) on,{n} {n:mod activado|mods activados},{n} {n:мод включён|мода включено|модов включено}
+{n} mod(s) on.,{n} {n:mod activado|mods activados}.,{n} {n:мод включён|мода включено|модов включено}.
+{n} mod(s) in {A},{n} {n:mod|mods} en {A},{A}: {n} {n:мод|мода|модов}
+No mods on,Ningún mod activado,Нет включённых модов
+No mods on.,Ningún mod activado.,Нет включённых модов.
+No mods in {a},No hay mods en {a},В профиле {a} нет модов
+Stop the game?,¿Detener el juego?,Остановить игру?
+Anything you haven’t saved in the game will be lost.,Perderás todo lo que no hayas guardado en el juego.,Всё несохранённое в игре будет потеряно.
+Starting Grand Theft Auto VI,Iniciando Grand Theft Auto VI,Запуск Grand Theft Auto VI
+Checking your mods,Comprobando tus mods,Проверка модов
+Without mods,Sin mods,Без модов
+Choose your game folder first.,Elige antes la carpeta del juego.,Сначала выберите папку игры.
+Choose your game folder first,Elige antes la carpeta del juego,Сначала выберите папку игры
+Which program runs your game?,¿Qué programa ejecuta tu juego?,Какая программа запускает игру?
+"Your game file is made for the Xbox, so Windows can’t start it by itself.","El archivo de tu juego está hecho para Xbox, así que Windows no puede iniciarlo por sí solo.","Файл игры создан для Xbox, поэтому Windows сама не может его запустить."
+"Choose the program you use to run it, such as Foxhound.exe, victory.exe, darner.exe, larp.exe or vodka.exe.","Elige el programa que usas para ejecutarlo, como Foxhound.exe, victory.exe, darner.exe, larp.exe o vodka.exe.","Выберите программу, которой вы его запускаете: Foxhound.exe, victory.exe, darner.exe, larp.exe или vodka.exe."
+Find it for me,Buscarlo por mí,Найти за меня
+The game can’t start yet,El juego aún no puede iniciarse,Игру пока нельзя запустить
+Before you play,Antes de jugar,Перед игрой
+Start anyway,Iniciar de todos modos,Всё равно запустить
+The game is running,El juego está en marcha,Игра запущена
+{n} mod(s) loaded,{n} {n:mod cargado|mods cargados},{n} {n:мод загружен|мода загружено|модов загружено}
+No mods loaded,Sin mods cargados,Без модов
+Deploy before launching?,¿Aplicar los cambios antes de iniciar?,Применить изменения перед запуском?
+This change isn’t in the game yet.,Este cambio aún no está en el juego.,Этого изменения ещё нет в игре.
+These changes aren’t in the game yet.,Estos cambios aún no están en el juego.,Этих изменений ещё нет в игре.
+Deploy and launch,Aplicar e iniciar,Применить и запустить
+Launch without [it|them],Iniciar sin aplicar,Запустить без них
+Was the problem still there?,¿Seguía el problema?,Проблема осталась?
+Nyxara is looking for the mod that causes it.,Nyxara busca el mod que lo causa.,"Nyxara ищет мод, который её вызывает."
+{n} mod(s) [is|are] still possible.,Aún {n:queda|quedan} {n} {n:mod posible|mods posibles}.,Под подозрением {n} {n:мод|мода|модов}.
+"Yes, still broken","Sí, sigue fallando","Да, осталась"
+"No, it worked","No, funcionó","Нет, всё работало"
+Stop searching,Dejar de buscar,Прекратить поиск
+Stopped,Detenido,Остановлено
+Your mods are as they were.,Tus mods están como antes.,Моды снова как были.
+{a} is the likely cause,Probablemente lo causa {a},Вероятная причина: {a}
+No single mod causes this,Ningún mod lo causa por sí solo,Один мод этого не вызывает
+Your setup is back as it was.,Tu configuración está como antes.,Всё возвращено как было.
+"Switch that mod off, or look for an update.",Desactiva ese mod o busca una actualización.,Выключите этот мод или поищите обновление.
+Two of your mods may not work together.,Puede que dos de tus mods no funcionen juntos.,"Возможно, два мода несовместимы друг с другом."
+Try it now,Pruébalo ahora,Проверьте сейчас
+Half of your mods are on: {a}.,La mitad de tus mods están activados: {a}.,Включена половина модов: {a}.
+"Start the game, try what went wrong before, then close it.","Inicia el juego, repite lo que fallaba y ciérralo.","Запустите игру, повторите то, что не работало, и закройте её."
+Nyxara asks what happened.,Nyxara te preguntará qué pasó.,"Nyxara спросит, что произошло."
+Start the game,Iniciar el juego,Запустить игру
+Later,Más tarde,Позже
+Installing {n} mod(s),Instalando {n} {n:mod|mods},Установка: {n} {n:мод|мода|модов}
+Installing {a},Instalando {a},Установка: {a}
+Installing,Instalando,Установка
+Each one is checked first.,Antes se comprueba cada uno.,Сначала каждый проверяется.
+Checking {n} mod(s) for updates,Buscando actualizaciones de {n} {n:mod|mods},Проверка обновлений: {n} {n:мод|мода|модов}
+Checking {a},Comprobando {a},Проверка: {a}
+Checking,Comprobando,Проверка
+Looking for conflicts,Buscando conflictos,Поиск конфликтов
+Which version of {a}?,¿Qué versión de {a}?,Какая версия {a}?
+"These versions replace each other, so choose one.","Estas versiones se reemplazan entre sí, así que elige una.","Эти версии заменяют друг друга, выберите одну."
+Choose what you want to install.,Elige qué quieres instalar.,"Выберите, что установить."
+Continue,Continuar,Продолжить
+Is this {a}?,¿Es esto {a}?,Это {a}?
+Your browser saved {a}. Its name doesn’t say which mod it is.,Tu navegador guardó {a}. Su nombre no dice qué mod es.,"Браузер сохранил {a}. По имени не понять, какой это мод."
+"Yes, install it","Sí, instalarlo","Да, установить"
+No,No,Нет
+Stop installing {a}?,¿Detener la instalación de {a}?,Прервать установку {a}?
+Anything downloaded so far is deleted.,Se borra lo que ya se había descargado.,Всё уже скачанное удаляется.
+Your game files haven’t been changed.,Los archivos del juego no han cambiado.,Файлы игры не изменены.
+Stop installing,Detener la instalación,Прервать установку
+Keep going,Seguir,Продолжить
+Install stopped,Instalación detenida,Установка прервана
+You can uninstall it from Mods.,Puedes desinstalarlo en Mods.,Его можно удалить на странице «Моды».
+Looking for the files of this mod.,Buscando los archivos de este mod.,Поиск файлов этого мода.
+Its page doesn’t say which GitHub project this is.,Su página no dice qué proyecto de GitHub es.,На его странице не указан проект GitHub.
+Choose the right one below.,Elige el correcto abajo.,Выберите нужный ниже.
+This site only gives its files to a browser.,Este sitio solo entrega sus archivos a un navegador.,Этот сайт отдаёт файлы только браузеру.
+"Yours opens for the download, and Nyxara installs the file as soon as it’s there.",Se abrirá el tuyo para la descarga y Nyxara instalará el archivo en cuanto llegue.,"Откроется ваш браузер, и Nyxara установит файл, как только он скачается."
+The download is compared with the fingerprint on GitHub.,La descarga se compara con la huella que publica GitHub.,Загрузка сверяется с контрольной суммой на GitHub.
+"GitHub lists no fingerprint for this file, so only its size can be checked.","GitHub no publica la huella de este archivo, así que solo se puede comprobar su tamaño.","На GitHub нет контрольной суммы этого файла, поэтому проверяется только размер."
+Nyxara checks every file before it goes into your game.,Nyxara comprueba cada archivo antes de ponerlo en tu juego.,Nyxara проверяет каждый файл перед добавлением в игру.
+"That’s a help, not a guarantee.","Es una ayuda, no una garantía.","Это помощь, а не гарантия."
+You have version {a}.,Tienes la versión {a}.,У вас версия {a}.
+"This replaces it, and you can go back.",Esta la reemplaza y puedes volver atrás.,"Эта заменит её, и можно вернуться назад."
+{a} also brings {b}.,{a} también trae {b}.,{a} тоже содержит {b}.
+Whichever mod loads later wins.,Gana el mod que cargue después.,"Побеждает мод, который загружается позже."
+"It needs {a}, which isn’t on.","Necesita {a}, que no está activado.","Ему нужен {a}, который не включён."
+This mod changes files inside the game’s archives.,Este mod cambia archivos dentro de los paquetes del juego.,Этот мод меняет файлы внутри архивов игры.
+"The RPF Manager installs it, and your archives stay as they are.",Lo instala el Gestor RPF y tus paquetes se quedan como están.,"Его устанавливает менеджер RPF, а ваши архивы не меняются."
+This file came from your PC.,Este archivo viene de tu PC.,Этот файл взят с вашего ПК.
+Only install it if you trust where you got it.,Instálalo solo si confías en su origen.,"Устанавливайте, только если доверяете источнику."
+Read the archive,Leer el paquete,Чтение архива
+Check the files,Comprobar los archivos,Проверка файлов
+Copy to your library,Copiar a tu biblioteca,Копирование в библиотеку
+Add to your load order,Añadir a tu orden de carga,Добавление в порядок загрузки
+Download,Descargar,Скачать
+Not listed,No consta,Не указано
+From,Origen,Источник
+Its page,Su página,Его страница
+Looking,Buscando,Поиск
+Goes into,Va a,Куда
+{a} profile,Perfil {a},Профиль {a}
+The game’s archives,Los paquetes del juego,Архивы игры
+Files,Archivos,Файлы
+Checked while installing,Se comprueban al instalar,Проверяются при установке
+from your PC,desde tu PC,с вашего ПК
+Which project is it?,¿Qué proyecto es?,Какой это проект?
+Which file fits?,¿Qué archivo encaja?,Какой файл подходит?
+From {a},De {a},Из {a}
+{n} file(s) will be installed,{n:Se instalará {n} archivo|Se instalarán {n} archivos},Будет установлено: {n} {n:файл|файла|файлов}
+Plugin,Plugin,Плагин
+Script,Script,Скрипт
+Archive,Paquete,Архив
+File,Archivo,Файл
+What changed in each version,Qué cambió en cada versión,Что изменилось в версиях
+Picture,Imagen,Картинка
+Guide,Guía,Руководство
+Get it with my browser,Descargar con mi navegador,Скачать браузером
+Waiting for your browser,Esperando a tu navegador,Ожидание браузера
+Next in line,El siguiente en la cola,Следующий в очереди
+"Save the file, and Nyxara takes it from there.",Guarda el archivo y Nyxara se encarga del resto.,"Сохраните файл, остальное сделает Nyxara."
+Almost there,Ya casi está,Почти готово
+Done,Listo,Готово
+Now,Ahora,Сейчас
+"It’s on in your {a} profile, and every file is in the game.",Está activado en tu perfil {a} y todos los archivos están en el juego.,"Он включён в профиле {a}, и все файлы уже в игре."
+It’s on in your {a} profile.,Está activado en tu perfil {a}.,Он включён в профиле {a}.
+Nyxara is putting it into the game.,Nyxara lo está poniendo en el juego.,Nyxara добавляет его в игру.
+"It’s switched off, as it was before.","Está desactivado, como antes.","Он выключен, как и раньше."
+"Deploy your changes, then start the game as usual.",Aplica los cambios e inicia el juego como siempre.,Примените изменения и запустите игру как обычно.
+Switched to {a},Ahora usas {a},Выбран профиль {a}
+Back to version {a},De vuelta a la versión {a},Снова версия {a}
+Back to {a},De vuelta a {a},Снова профиль {a}
+With the same mods on,Con los mismos mods activados,С теми же включёнными модами
+All mods are off in it,Tiene todos los mods desactivados,Все моды в нём выключены
+All mods are off in it at first.,Al principio tiene todos los mods desactivados.,Сначала все моды в нём выключены.
+{a} has no mods on,{a} no tiene mods activados,В профиле {a} нет включённых модов
+"Turn on at least one mod, then you can share it.",Activa al menos un mod y podrás compartirlo.,"Включите хотя бы один мод, и им можно будет поделиться."
+Share {a},Compartir {a},Поделиться: {a}
+Send this code to another player.,Envía este código a otro jugador.,Отправьте этот код другому игроку.
+"It holds the list of {n} mod(s) and their order, not the mods themselves.","Contiene la lista de {n} {n:mod|mods} y su orden, no los mods en sí.","В нём список из {n} {n:мода|модов|модов} и их порядок, но не сами моды."
+Nyxara gets those from their own pages.,Nyxara los obtiene de sus propias páginas.,Nyxara берёт их с их страниц.
+"Only you have {a}, so send [it|them] yourself.","Solo tú tienes {a}, así que envíalo tú.","Только у вас есть {a}, отправьте их сами."
+Copy code,Copiar código,Копировать код
+Code copied,Código copiado,Код скопирован
+Picture changed,Imagen cambiada,Картинка изменена
+Picture removed,Imagen quitada,Картинка убрана
+Rename {a},Cambiar el nombre de {a},Переименовать {a}
+Its mods and settings stay the same.,Sus mods y ajustes no cambian.,Его моды и настройки не меняются.
+Renamed to {a},Ahora se llama {a},Новое название: {a}
+{a} is in use,{a} está en uso,{a} используется
+"Switch to another profile first, then you can delete this one.",Cambia antes a otro perfil y podrás eliminar este.,"Сначала выберите другой профиль, затем этот можно удалить."
+Delete {a}?,¿Eliminar {a}?,Удалить {a}?
+Its mod list and load order are deleted.,Se eliminan su lista de mods y su orden de carga.,Список модов и порядок загрузки удаляются.
+Your mods stay.,Tus mods se quedan.,Ваши моды остаются.
+Delete profile,Eliminar perfil,Удалить профиль
+Close Nyxara?,¿Cerrar Nyxara?,Закрыть Nyxara?
+It’s still deploying.,Aún se están aplicando los cambios.,Изменения ещё применяются.
+Closing now could leave the game half changed.,"Si cierras ahora, el juego podría quedar a medio cambiar.","Если закрыть сейчас, игра может остаться изменённой наполовину."
+You have {n} change(s) that aren’t deployed.,Tienes {n} {n:cambio|cambios} sin aplicar.,Не применено: {n} {n:изменение|изменения|изменений}.
+They’ll still be here next time.,Seguirán aquí la próxima vez.,Они сохранятся до следующего раза.
+Your mods stay as they are.,Tus mods se quedan como están.,Ваши моды останутся как есть.
+Checking for updates,Buscando actualizaciones,Проверка обновлений
+You have the latest version,Tienes la última versión,У вас последняя версия
+Couldn’t check,No se pudo comprobar,Не удалось проверить
+Nyxara {a} is ready,Nyxara {a} está lista,Nyxara {a} готова
+"Nyxara downloads it, checks it and opens again by itself.","Nyxara la descarga, la comprueba y se vuelve a abrir sola.","Nyxara скачает её, проверит и откроется снова сама."
+Get it from the GitHub page.,Descárgala desde la página de GitHub.,Скачайте её со страницы GitHub.
+Open GitHub,Abrir GitHub,Открыть GitHub
+Getting Nyxara {a},Descargando Nyxara {a},Загрузка Nyxara {a}
+Made by Aciseus,Hecho por Aciseus,Автор: Aciseus
+Get the new version,Obtener la versión nueva,Получить новую версию
+Top right,Arriba a la derecha,Справа вверху
+Bottom left,Abajo a la izquierda,Слева внизу
+Bottom right,Abajo a la derecha,Справа внизу
+Starting,Iniciando,Запуск
+Create profile,Crear perfil,Создать профиль
+Enabled,Activados,Включённые
+Incompatible,Incompatible,Несовместимые
+It now loads at place {n}.,Ahora carga en el puesto {n}.,Теперь загружается на месте {n}.
+Looking for an update,Buscando una actualización,Поиск обновления
+No newer version to find,No hay ninguna versión más nueva,Новой версии не найдено
+This mod has no page or project that Nyxara can check.,Este mod no tiene página ni proyecto que Nyxara pueda comprobar.,"У этого мода нет страницы или проекта, которые Nyxara может проверить."
+Updating {a},Actualizando {a},Обновление: {a}
+You can keep using Nyxara.,Puedes seguir usando Nyxara.,Nyxara можно пользоваться дальше.
+Update {a} to {b}?,¿Actualizar {a} a {b}?,Обновить {a} до {b}?
+Choose the file that fits.,Elige el archivo que encaja.,Выберите подходящий файл.
+You can go back later.,Podrás volver atrás después.,Позже можно вернуться назад.
+Some mods couldn’t be checked,No se pudieron comprobar algunos mods,Некоторые моды не удалось проверить
+All mods are up to date,Todos los mods están al día,Все моды обновлены
+{n} mod update(s) ready,{n} {n:actualización de mod lista|actualizaciones de mods listas},Готово {n} {n:обновление|обновления|обновлений} модов
+"The versions you have now are kept, so you can go back.","Se guardan las versiones que tienes ahora, así que puedes volver atrás.","Текущие версии сохраняются, можно вернуться назад."
+Update all,Actualizar todos,Обновить все
+Give it a name.,Ponle un nombre.,Дайте ему название.
+Then choose the files it puts into the game.,Después elige los archivos que pone en el juego.,"Затем выберите файлы, которые он добавит в игру."
+Choose files,Elegir archivos,Выбрать файлы
+Change category,Cambiar categoría,Изменить категорию
+Category of {a},Categoría de {a},Категория {a}
+Save,Guardar,Сохранить
+Edit its settings file,Editar su archivo de ajustes,Изменить файл настроек
+Which settings file?,¿Qué archivo de ajustes?,Какой файл настроек?
+Go back to the earlier version,Volver a la versión anterior,Вернуть прежнюю версию
+Allow updates again,Permitir actualizaciones de nuevo,Снова разрешить обновления
+Keep this version,Conservar esta versión,Оставить эту версию
+Updates are allowed again,Vuelve a admitir actualizaciones,Обновления снова разрешены
+This version is kept,Se conserva esta versión,Эта версия оставлена
+Save as a zip to share,Guardar como zip para compartir,"Сохранить в zip, чтобы поделиться"
+Saved,Guardado,Сохранено
+Let go to add the file,Suelta para añadir el archivo,"Отпустите, чтобы добавить файл"
+Your mod library is empty,Tu biblioteca de mods está vacía,Библиотека модов пуста
+All categories,Todas las categorías,Все категории
+Load order sorted,Orden de carga actualizado,Порядок загрузки обновлён
+{n} mod(s) moved,{n} {n:mod movido|mods movidos},Перемещено: {n} {n:мод|мода|модов}
+Already in the best order,Ya está en el mejor orden,Порядок уже лучший
+Nothing needed to move.,No hacía falta mover nada.,Ничего перемещать не нужно.
+Take all mods out of the game?,¿Sacar todos los mods del juego?,Убрать все моды из игры?
+Nyxara removes every file it added and puts the original files back.,Nyxara quita todos los archivos que añadió y devuelve los originales.,Nyxara удалит все добавленные файлы и вернёт исходные.
+Your mods stay in this list.,Tus mods siguen en esta lista.,Моды останутся в списке.
+Take them out,Sacarlos,Убрать
+The game is clean,El juego está limpio,Игра чистая
+{n} file(s) taken out.,{n} {n:archivo sacado|archivos sacados}.,Убрано: {n} {n:файл|файла|файлов}.
+Deploy to put your mods back.,Aplica los cambios para volver a poner tus mods.,"Примените изменения, чтобы вернуть моды."
+Get the ViceHook loader,Obtener el cargador de ViceHook,Получить загрузчик ViceHook
+Choose your launcher,Elegir tu lanzador,Выбрать лаунчер
+Get it from Microsoft,Obtenerlo de Microsoft,Скачать у Microsoft
+Fix this,Arreglarlo,Исправить
+Works for me,Me funciona,У меня работает
+Mark as working,Me funciona,Отметить рабочим
+Mark removed,Marca quitada,Отметка снята
+{a} marked as working,{a} marcado como que funciona,{a}: отмечен как рабочий
+Nyxara remembers this for your game version.,Nyxara lo recuerda para tu versión del juego.,Nyxara запомнит это для вашей версии игры.
+{n} file(s) replaced by {m},{n} {n:archivo reemplazado|archivos reemplazados} por el mod {m},{n} {n:файл заменён|файла заменено|файлов заменено} модом {m}
+Wins over {n},Gana al mod {n},Побеждает мод {n}
+Replaces {a},Reemplaza a {a},Заменяет {a}
+Replaced by {a},Reemplazado por {a},Заменён модом {a}
+Combined copy in use,Se usa la copia combinada,Используется объединённая копия
+Edited by you,Editado por ti,Изменено вами
+Needs another mod,Necesita otro mod,Нужен другой мод
+Needs a mod that is off,Necesita un mod desactivado,Нужный мод выключен
+Needs a newer mod,Necesita un mod más nuevo,Нужен более новый мод
+Loads too early,Carga demasiado pronto,Загружается слишком рано
+Loader missing,Falta el cargador,Нет загрузчика
+Needs a loader,Necesita un cargador,Нужен загрузчик
+Held back after a game update,Retenido tras actualizarse el juego,Придержан после обновления игры
+Needs attention,Necesita atención,Требует внимания
+Requires {a} which is not installed.,"Necesita {a}, que no está instalado.","Нужен {a}, который не установлен."
+Requires {a} but it is disabled.,"Necesita {a}, pero está desactivado.","Нужен {a}, но он выключен."
+Requires {a} but {b} is installed.,"Necesita {a}, pero está instalada la {b}.","Нужен {a}, но установлена версия {b}."
+Loads before its dependency {a} (use Auto-sort).,"Carga antes que {a}, que necesita (usa Ordenar).",Загружается раньше нужного ему {a} (нажмите «Упорядочить»).
+Declares a conflict with enabled mod {a}.,"Es incompatible con {a}, que está activado.",Несовместим с включённым модом {a}.
+Game build changed: script files held back until marked compatible.,El juego se actualizó: los scripts se retienen hasta que los marques como que funcionan.,"Игра обновилась: скрипты придержаны, пока вы не отметите их рабочими."
+Needs your runner,Necesita tu lanzador,Нужен ваш лаунчер
+Files missing,Faltan archivos,Не хватает файлов
+Files changed,Archivos cambiados,Файлы изменены
+Ready in game,Listo en el juego,Готов в игре
+Backup copy,Copia de seguridad,Резервная копия
+No ViceHook,Sin ViceHook,Нет ViceHook
+No launcher,Sin lanzador,Нет лаунчера
+No game_scarlett_master.exe,Sin game_scarlett_master.exe,Нет game_scarlett_master.exe
+Not there,No existe,Нет на месте
+Launcher mods folder,Carpeta de mods del lanzador,Папка модов лаунчера
+{n} plugin(s),{n} {n:plugin|plugins},{n} {n:плагин|плагина|плагинов}
+Checking where games are usually installed,Mirando donde suelen instalarse los juegos,Проверка обычных папок с играми
+Looking for launchers on your drives,Buscando lanzadores en tus discos,Поиск лаунчеров на дисках
+Checking mods folders,Comprobando carpetas de mods,Проверка папок модов
+Found your game,Juego encontrado,Игра найдена
+Found some folders,Se encontraron algunas carpetas,Найдены некоторые папки
+Nothing was found,No se encontró nada,Ничего не найдено
+"Check the folders, then save.",Revisa las carpetas y guarda.,Проверьте папки и сохраните.
+Choose your game folder yourself.,Elige tú la carpeta del juego.,Выберите папку игры сами.
+Your folders are filled in.,Tus carpetas ya están rellenas.,Папки заполнены.
+The game isn't in this folder,El juego no está en esta carpeta,В этой папке нет игры
+Nyxara looks for a file called game_scarlett_master.exe.,Nyxara busca un archivo llamado game_scarlett_master.exe.,Nyxara ищет файл game_scarlett_master.exe.
+No launcher found,No se encontró ningún lanzador,Лаунчер не найден
+"You need a program that runs the game, such as vodka.exe or larp.exe.","Necesitas un programa que ejecute el juego, como vodka.exe o larp.exe.","Нужна программа для запуска игры, например vodka.exe или larp.exe."
+That isn’t a folder,Eso no es una carpeta,Это не папка
+Drop the whole game folder here.,Suelta aquí la carpeta completa del juego.,Перетащите сюда всю папку игры.
+Check that it’s the right folder.,Comprueba que sea la carpeta correcta.,"Проверьте, та ли это папка."
+Folders saved,Carpetas guardadas,Папки сохранены
+You can change them in Settings.,Puedes cambiarlas en Ajustes.,Их можно изменить в настройках.
+"game_scarlett_master.exe isn’t in this folder, so it can’t be your game folder.","game_scarlett_master.exe no está en esta carpeta, así que no puede ser la del juego.","В этой папке нет game_scarlett_master.exe, значит, это не папка игры."
+"ViceHook isn’t in this folder, so most mods won’t load from it.","ViceHook no está en esta carpeta, así que la mayoría de los mods no cargarán desde ella.","В этой папке нет ViceHook, поэтому большинство модов из неё не загрузится."
+"No launcher that Nyxara knows is in this folder, so it can’t start the game from it.","En esta carpeta no hay ningún lanzador que Nyxara conozca, así que no puede iniciar el juego desde ella.","В этой папке нет известного Nyxara лаунчера, поэтому запустить игру из неё нельзя."
+Looking for your game,Buscando tu juego,Поиск игры
+Looking through {a},Mirando en {a},Просмотр: {a}
+Let go to use this folder,Suelta para usar esta carpeta,"Отпустите, чтобы выбрать эту папку"
+Your folders are set,Tus carpetas están configuradas,Папки настроены
+Drop your game folder here,Suelta aquí la carpeta del juego,Перетащите сюда папку игры
+"Check them below, then save.",Revísalas abajo y guarda.,Проверьте их ниже и сохраните.
+{n} file(s) checked,{n} {n:archivo comprobado|archivos comprobados},Проверено: {n} {n:файл|файла|файлов}
+Checking every file inside,Comprobando todos los archivos,Проверка всех файлов внутри
+Save folders,Guardar carpetas,Сохранить папки
+Save and continue,Guardar y continuar,Сохранить и продолжить
+Skip for now,Omitir por ahora,Пропустить
+That is not your game folder.,Esa no es la carpeta del juego.,Это не папка игры.
+Nyxara needs your game folder or a mods folder before you can save.,Nyxara necesita la carpeta del juego o una de mods para poder guardar.,"Чтобы сохранить, нужна папка игры или папка модов."
+Searching your PC,Buscando en tu PC,Поиск на вашем ПК
+Game folder chosen,Carpeta del juego elegida,Папка игры выбрана
+No game folder chosen yet,Aún no hay carpeta del juego,Папка игры ещё не выбрана
+Get {a}?,¿Obtener {a}?,Получить {a}?
+Made by {a}.,Hecho por {a}.,Автор: {a}.
+Nyxara gets the mods you don’t have from their own pages and checks each file.,Nyxara obtiene los mods que te faltan de sus propias páginas y comprueba cada archivo.,Nyxara скачает недостающие моды с их страниц и проверит каждый файл.
+Only use codes from people you trust.,Usa solo códigos de gente en quien confíes.,"Используйте коды только от тех, кому доверяете."
+You have it,Ya lo tienes,Уже есть
+Only your friend has it,Solo lo tiene tu amigo,Есть только у вашего друга
+Getting {a},Obteniendo {a},Загрузка: {a}
+{a} is ready to use,{a} está listo para usar,{a}: можно использовать
+Looking for the mods,Buscando los mods,Поиск модов
+{n} mod(s) couldn’t be fetched.,No se {n:pudo|pudieron} obtener {n} {n:mod|mods}.,Не удалось получить {n} {n:мод|мода|модов}.
+Get [it|them] yourself.,Consíguelos tú.,Скачайте их сами.
+Everything in this code is installed.,Todo lo de este código está instalado.,Всё из этого кода установлено.
+Waiting,En espera,Ожидание
+Browser,Navegador,Браузер
+Get this one from its page.,Descárgalo desde su página.,Скачайте его со страницы.
+"This mod was added from a file, so only your friend has it.","Este mod se añadió desde un archivo, así que solo lo tiene tu amigo.","Этот мод добавлен из файла, он есть только у вашего друга."
+"There is more than one file, so choose it yourself.","Hay más de un archivo, así que elígelo tú.","Файлов несколько, выберите сами."
+{n} mod(s) in it [isn’t|aren’t] installed here,{n} de sus mods no {n:está instalado|están instalados} aquí,Из него здесь не установлено: {n} {n:мод|мода|модов}
+Nothing,Nada,Пустого
+Mods from {a},Mods de {a},Моды из {a}
+Last played {A}.,Última partida: {A}.,Последняя игра: {A}.
+Never played.,Sin jugar.,Ещё не использовался.
+Profile saved,Perfil guardado,Профиль сохранён
+{n} profile(s),{n} {n:perfil|perfiles},{n} {n:профиль|профиля|профилей}
+using {a},en uso: {a},используется {a}
+No conflicts found,No hay conflictos,Конфликтов не найдено
+{n} conflict(s) found,{n} {n:conflicto encontrado|conflictos encontrados},Найдено: {n} {n:конфликт|конфликта|конфликтов}
+{a} needs a decision.,Hay que decidir sobre {a}.,"Нужно решить, что делать с {a}."
+Merged file saved,Archivo combinado guardado,Объединённый файл сохранён
+It loads later than the others.,Carga después que los demás.,Он загружается позже остальных.
+Merged copy in use,Se usa la copia combinada,Используется объединённая копия
+Both bring the same file,Ambos traen el mismo archivo,Оба содержат один и тот же файл
+{a} wins by load order,{a} gana por el orden de carga,{a} побеждает по порядку загрузки
+{n} conflict(s),{n} {n:conflicto|conflictos},{n} {n:конфликт|конфликта|конфликтов}
+No conflicts,Sin conflictos,Нет конфликтов
+{n} mod(s) with a problem,{n} {n:mod|mods} con un problema,{n} {n:мод|мода|модов} с проблемой
+It’s switched on.,Está activado.,Он включён.
+It’s switched off.,Está desactivado.,Он выключен.
+"{a} and {b} bring exactly the same file, so it doesn’t matter which one is used.","{a} y {b} traen exactamente el mismo archivo, así que da igual cuál se use.","{a} и {b} содержат один и тот же файл, поэтому неважно, какой используется."
+{a} and {b} both change this file.,{a} y {b} cambian este archivo.,{a} и {b} меняют этот файл.
+"{a} loads later, so its version is used.","{a} carga después, así que se usa su versión.","{a} загружается позже, поэтому используется его версия."
+You don’t need to do anything.,No tienes que hacer nada.,Делать ничего не нужно.
+Using all of {a},Se usa todo lo de {a},Взято всё из {a}
+Save the merged file to keep this.,Guarda el archivo combinado para conservarlo.,"Сохраните объединённый файл, чтобы это оставить."
+The merged copy is used for both mods.,Se usa la copia combinada para ambos mods.,Для обоих модов используется объединённая копия.
+{a} wins right now because it loads later.,Ahora gana {a} porque carga después.,"Сейчас побеждает {a}, потому что загружается позже."
+Loads at place {n},Carga en el puesto {n},Загружается на месте {n}
+Stop combining,Dejar de combinar,Не объединять
+Combine by itself,Combinar automáticamente,Объединить автоматически
+Both mods are combined,Los dos mods están combinados,Оба мода объединены
+The load order decides again,Vuelve a decidir el orden de carga,Снова решает порядок загрузки
+Both change {a}.,Ambos cambian {a}.,Оба меняют {a}.
+"There, {a} wins.",Ahí gana {a}.,Там побеждает {a}.
+Comparing the files,Comparando los archivos,Сравнение файлов
+Saved.,Guardado.,Сохранено.
+Nyxara uses the merged copy next time you deploy.,Nyxara usará la copia combinada la próxima vez que apliques los cambios.,Nyxara использует объединённую копию при следующем применении.
+"{n} from {a}, {m} from {b}.","{n} de {a}, {m} de {b}.","{n} из {a}, {m} из {b}."
+The original files stay untouched.,Los archivos originales no se tocan.,Исходные файлы не меняются.
+These files can’t be shown line by line.,Estos archivos no se pueden mostrar línea por línea.,Эти файлы нельзя показать построчно.
+Choose the mod whose file you want.,Elige el mod cuyo archivo quieres.,"Выберите мод, чей файл вам нужен."
+Save merged file,Guardar archivo combinado,Сохранить объединённый файл
+Already saved,Ya está guardado,Уже сохранено
+The merged copy is in use.,Se usa la copia combinada.,Объединённая копия используется.
+Your clean game is recorded,Se registró tu juego limpio,Чистая игра записана
+{n} file(s).,{n} {n:archivo|archivos}.,{n} {n:файл|файла|файлов}.
+Next time Nyxara can tell what changed.,La próxima vez Nyxara sabrá qué ha cambiado.,"В следующий раз Nyxara поймёт, что изменилось."
+All game files are fine,Todos los archivos del juego están bien,Все файлы игры в порядке
+Nothing was missing or damaged.,No faltaba ni estaba dañado nada.,Ничего не пропало и не повреждено.
+{n} file(s) [is|are] different,{n} {n:archivo es distinto|archivos son distintos},Отличается: {n} {n:файл|файла|файлов}
+"If the game was updated, record it as the new clean version.","Si el juego se actualizó, regístralo como la nueva versión limpia.","Если игра обновилась, запишите её как новую чистую версию."
+"If not, repair it with the program you got the game from.","Si no, repáralo con el programa del que lo obtuviste.","Если нет, восстановите её той программой, из которой получили игру."
+Record as clean,Registrar como limpio,Записать как чистую
+Used the next time you launch.,Se usará la próxima vez que inicies.,Сработает при следующем запуске.
+Nyxara will go to the tray after launch,Nyxara irá a la bandeja tras iniciar,Nyxara свернётся в трей после запуска
+Nyxara stays open after launch,Nyxara seguirá abierta tras iniciar,Nyxara останется открытой после запуска
+Mods are taken out after playing,Los mods se sacan después de jugar,Моды убираются после игры
+Mods stay in the game after playing,Los mods se quedan en el juego después de jugar,Моды остаются в игре после закрытия
+Scripts are held back after a game update,Los scripts se retienen tras actualizarse el juego,Скрипты придерживаются после обновления игры
+Scripts are no longer held back,Los scripts ya no se retienen,Скрипты больше не придерживаются
+Version not listed,Versión desconocida,Версия не указана
+No game folder yet,Aún no hay carpeta del juego,Папка игры не выбрана
+Choose the folder with game_scarlett_master.exe in it.,Elige la carpeta que contiene game_scarlett_master.exe.,"Выберите папку, где лежит game_scarlett_master.exe."
+Game folder changed,Carpeta del juego cambiada,Папка игры изменена
+Check files,Comprobar archivos,Проверить файлы
+Checking every file.,Comprobando todos los archivos.,Проверка всех файлов.
+Compares every file with a clean copy of the list,Compara cada archivo con una lista del juego limpio,Сравнивает каждый файл со списком чистой игры
+{n} file(s) changed.,{n} {n:archivo cambió|archivos cambiaron}.,Изменено: {n} {n:файл|файла|файлов}.
+Checked {A}.,Comprobado {A}.,Проверено {A}.
+All files are fine.,Todos los archivos están bien.,Все файлы в порядке.
+Choose the program that runs your game,Elige el programa que ejecuta tu juego,"Выберите программу, которая запускает игру"
+Launcher changed,Lanzador cambiado,Лаунчер изменён
+ViceHook is installed but switched off,ViceHook está instalado pero desactivado,"ViceHook установлен, но выключен"
+ViceHook {a} is on,ViceHook {a} está activado,ViceHook {a} включён
+Most mods need ViceHook to load,La mayoría de los mods necesitan ViceHook para cargar,Большинству модов нужен ViceHook
+{a} free where your mods go,{a} libres donde van tus mods,"Свободно {a} там, куда ставятся моды"
+Nothing to clear,Nada que borrar,Очищать нечего
+Clearing it can fix graphics problems.,Borrarla puede arreglar problemas gráficos.,Очистка может исправить проблемы с графикой.
+Cache cleared,Caché borrada,Кэш очищен
+{a} freed.,{a} liberados.,Освобождено {a}.
+The next start takes longer.,El próximo inicio tardará más.,Следующий запуск займёт больше времени.
+In use now,En uso ahora,Используется сейчас
+Game version {a},Versión del juego {a},Версия игры {a}
+Go back to this version?,¿Volver a esta versión?,Вернуться к этой версии?
+Only the game program itself is replaced.,Solo se reemplaza el programa del juego.,Заменяется только сама программа игры.
+The one you have now is backed up first.,Antes se guarda una copia del que tienes ahora.,Сначала сохраняется копия текущей.
+Backup restored,Copia restaurada,Копия восстановлена
+Delete this backup?,¿Eliminar esta copia?,Удалить эту копию?
+You won’t be able to go back to this version.,No podrás volver a esta versión.,Вернуться к этой версии будет нельзя.
+Delete backup,Eliminar copia,Удалить копию
+Backup deleted,Copia eliminada,Копия удалена
+Making a backup,Haciendo una copia,Создание копии
+Backup made,Copia hecha,Копия создана
+You already have this one,Ya tienes esta,Такая копия уже есть
+You can restore it any time.,Puedes restaurarla cuando quieras.,Её можно восстановить в любое время.
+This version of the game program is backed up.,Esta versión del programa ya tiene copia.,Эта версия программы уже сохранена.
+{n} backup(s),{n} {n:copia|copias},{n} {n:копия|копии|копий}
+Added to your mods,Añadido a tus mods,Добавлено к модам
+Moved out of the game,Sacado del juego,Убрано из игры
+Left where it is,Se deja donde está,Оставлено на месте
+Comfortable,Cómodo,Просторный
+Compact,Compacto,Компактный
+Small,Pequeño,Мелкий
+Normal,Normal,Обычный
+Large,Grande,Крупный
+Automatic,Automático,Автоматически
+Ask me,Preguntar,Спрашивать
+Never,Nunca,Никогда
+No limit,Sin límite,Без ограничений
+Short,Poco,Недолго
+Long,Mucho,Долго
+Stable,Estable,Стабильная
+Preview,Preliminar,Предварительная
+Low,Baja,Низкое
+Medium,Media,Среднее
+High,Alta,Высокое
+About,Acerca de,О программе
+No graphics card in use,Sin tarjeta gráfica en uso,Видеокарта не используется
+Couldn’t be read,No se pudo leer,Не удалось узнать
+Graphics card,Tarjeta gráfica,Видеокарта
+Processor,Procesador,Процессор
+Memory,Memoria,Память
+Display,Pantalla,Экран
+{n} thread(s),{n} {n:hilo|hilos},{n} {n:поток|потока|потоков}
+Checking your PC,Comprobando tu PC,Проверка вашего ПК
+"Graphics card, processor, memory and display","Tarjeta gráfica, procesador, memoria y pantalla","Видеокарта, процессор, память и экран"
+Your settings already fit your PC,Tus ajustes ya encajan con tu PC,Настройки уже подходят вашему ПК
+Nothing needs to change.,No hace falta cambiar nada.,Менять ничего не нужно.
+Apply recommended settings?,¿Aplicar los ajustes recomendados?,Применить рекомендуемые настройки?
+Chosen for this PC.,Elegidos para este PC.,Подобраны для этого ПК.
+{n} setting(s) will change.,{n:Cambiará|Cambiarán} {n} {n:ajuste|ajustes}.,Изменится: {n} {n:настройка|настройки|настроек}.
+Recommended settings applied,Ajustes recomendados aplicados,Рекомендуемые настройки применены
+{n} setting(s) changed,{n} {n:ajuste cambiado|ajustes cambiados},Изменено: {n} {n:настройка|настройки|настроек}
+Everything is already at its default,Todo está ya en su valor predeterminado,Всё уже по умолчанию
+"You haven’t changed any settings, so there’s nothing to reset.","No has cambiado ningún ajuste, así que no hay nada que restablecer.","Вы ничего не меняли, сбрасывать нечего."
+Reset to default settings?,¿Restablecer los ajustes predeterminados?,Сбросить настройки?
+{n} setting(s) [goes|go] back to the original value.,{n} {n:ajuste vuelve|ajustes vuelven} a su valor original.,К исходному значению вернётся: {n} {n:настройка|настройки|настроек}.
+"Your mods, profiles and folders stay as they are.","Tus mods, perfiles y carpetas se quedan como están.","Моды, профили и папки не изменятся."
+Default settings applied,Ajustes predeterminados aplicados,Настройки сброшены
+{n} setting(s) reset,{n} {n:ajuste restablecido|ajustes restablecidos},Сброшено: {n} {n:настройка|настройки|настроек}
+{A} → {B},{A} → {B},{A} → {B}
+Asking GitHub,Consultando GitHub,Запрос к GitHub
+No versions are published yet,Aún no hay versiones publicadas,Версий пока нет
+You find new ones on the GitHub page.,Las nuevas aparecen en la página de GitHub.,Новые появляются на странице GitHub.
+Which version?,¿Qué versión?,Какая версия?
+Use this version,Usar esta versión,Использовать эту версию
+The disclaimer shows every time,El aviso se muestra cada vez,Предупреждение показывается каждый раз
+The disclaimer is hidden,El aviso está oculto,Предупреждение скрыто
+Motion is reduced,Movimiento reducido,Движения меньше
+Motion is back on,Movimiento activado de nuevo,Анимация снова включена
+Notifications are on,Notificaciones activadas,Уведомления включены
+Notifications are off,Notificaciones desactivadas,Уведомления выключены
+Your name,Tu nombre,Ваше имя
+Name,Nombre,Имя
+Friends see it when they open your code.,Tus amigos lo ven al abrir tu código.,"Друзья увидят его, когда откроют ваш код."
+Stop checking new mods?,¿Dejar de comprobar los mods nuevos?,Не проверять новые моды?
+"Two mods could change the same file without you knowing, and the game may crash.","Dos mods podrían cambiar el mismo archivo sin que lo sepas, y el juego podría fallar.","Два мода могут незаметно изменить один файл, и игра может дать сбой."
+Stop checking,Dejar de comprobar,Не проверять
+Start without BattlEye?,¿Iniciar sin BattlEye?,Запускать без BattlEye?
+Only for story mode.,Solo para el modo historia.,Только для сюжетного режима.
+Never go online like this: Rockstar Games can ban accounts.,Nunca te conectes así: Rockstar Games puede prohibir cuentas.,Никогда не выходите так в сеть: Rockstar Games может заблокировать аккаунт.
+A game version that doesn’t know this option ignores it.,Una versión del juego que no conozca esta opción la ignora.,"Версия игры, которая не знает этого параметра, его пропустит."
+Switch to preview versions?,¿Pasar a versiones preliminares?,Перейти на предварительные версии?
+They get new features early but have more bugs.,"Traen antes las novedades, pero con más errores.","В них новинки раньше, но и ошибок больше."
+Switch,Cambiar,Перейти
+Not set,Sin configurar,Не задано
+Your system language isn’t available yet,El idioma de tu sistema aún no está disponible,Язык вашей системы пока недоступен
+It already matches your system,Ya coincide con tu sistema,Уже совпадает с системным
+This is a notification,Esto es una notificación,Это уведомление
+"It slides in, then leaves by itself.",Aparece y se va sola.,Оно появляется и само исчезает.
+Nyxara asks GitHub when you open it,Nyxara consulta GitHub al abrirse,Nyxara проверяет GitHub при открытии
+Used the next time you open Nyxara,Se usará la próxima vez que abras Nyxara,Сработает при следующем открытии Nyxara
+Your mods were moved,Tus mods se han movido,Моды перемещены
+Nyxara is proprietary.,Nyxara es software propietario.,Nyxara — проприетарная программа.
+"You can contribute to the official repository, but not sell or redistribute the code.","Puedes contribuir al repositorio oficial, pero no vender ni redistribuir el código.","Можно вносить вклад в официальный репозиторий, но нельзя продавать или распространять код."
+The parts other people made keep their own licences.,Las partes hechas por otras personas conservan sus propias licencias.,"Части, созданные другими людьми, сохраняют свои лицензии."
+Show their licences,Mostrar sus licencias,Показать их лицензии
+What Nyxara did,Lo que hizo Nyxara,Действия Nyxara
+The game,El juego,Игра
+Crash help,Ayuda con fallos,Помощь при сбоях
+Nothing matches.,No hay coincidencias.,Совпадений нет.
+Start the game and its messages appear here.,Inicia el juego y sus mensajes aparecerán aquí.,"Запустите игру, и её сообщения появятся здесь."
+Nothing has happened yet.,Aún no ha pasado nada.,Пока ничего не произошло.
+Copied,Copiado,Скопировано
+Making a report,Creando un informe,Создание отчёта
+Report saved,Informe guardado,Отчёт сохранён
+Nothing is sent anywhere,No se envía nada a ningún sitio,Ничего никуда не отправляется
+{n} line(s),{n} {n:línea|líneas},{n} {n:строка|строки|строк}
+Vehicles,Vehículos,Транспорт
+Player,Jugador,Игрок
+Scripts,Scripts,Скрипты
+Paint Jobs,Pinturas,Раскраски
+Maps,Mapas,Карты
+Weapons,Armas,Оружие
+Graphics,Gráficos,Графика
+Miscellaneous,Varios,Разное
+Cars,Coches,Автомобили
+Motorcycles,Motos,Мотоциклы
+Trucks and vans,Camiones y furgonetas,Грузовики и фургоны
+Boats,Barcos,Лодки
+Aircraft,Aeronaves,Авиация
+Emergency,Emergencias,Экстренные службы
+Handling,Conducción,Управляемость
+Mod loaders,Cargadores de mods,Загрузчики модов
+Mod managers,Gestores de mods,Менеджеры модов
+Archive tools,Herramientas de paquetes,Работа с архивами
+Editors,Editores,Редакторы
+Maps and trackers,Mapas y rastreadores,Карты и трекеры
+Clothing,Ropa,Одежда
+Characters,Personajes,Персонажи
+Hair and tattoos,Pelo y tatuajes,Причёски и татуировки
+Animations,Animaciones,Анимации
+Abilities,Habilidades,Способности
+Mod menus,Menús de mods,Мод-меню
+Script hooks,Script hooks,Script Hook
+Missions and jobs,Misiones y trabajos,Миссии и работа
+Gameplay,Jugabilidad,Геймплей
+Police and crime,Policía y crimen,Полиция и преступность
+Vehicle scripts,Scripts de vehículos,Скрипты для транспорта
+Multiplayer,Multijugador,Мультиплеер
+Car liveries,Pinturas de coches,Ливреи автомобилей
+Police and emergency,Policía y emergencias,Полиция и экстренные службы
+Racing,Carreras,Гонки
+Brands and companies,Marcas y empresas,Бренды и компании
+Aircraft and boats,Aeronaves y barcos,Авиация и лодки
+Interiors,Interiores,Интерьеры
+Buildings,Edificios,Здания
+Islands and areas,Islas y zonas,Острова и районы
+Roads and tracks,Carreteras y circuitos,Дороги и трассы
+Nature,Naturaleza,Природа
+Pistols,Pistolas,Пистолеты
+Rifles and SMGs,Rifles y subfusiles,Винтовки и пистолеты-пулемёты
+Shotguns and heavy,Escopetas y pesadas,Дробовики и тяжёлое
+Melee,Cuerpo a cuerpo,Ближний бой
+Attachments,Accesorios,Обвесы
+Damage and recoil,Daño y retroceso,Урон и отдача
+Lighting and weather,Iluminación y clima,Освещение и погода
+Textures,Texturas,Текстуры
+Shaders and presets,Shaders y preajustes,Шейдеры и пресеты
+HUD and interface,HUD e interfaz,HUD и интерфейс
+Audio and radio,Audio y radio,Звук и радио
+Save games,Partidas guardadas,Сохранения
+Fixes and tweaks,Arreglos y retoques,Исправления и твики
+Intro and loading,Introducción y carga,Заставка и загрузка
+Languages,Idiomas,Языки
+The mod sites can’t be reached right now.,No se puede acceder a los sitios de mods ahora mismo.,Сайты модов сейчас недоступны.
+"Check your connection, then refresh.",Comprueba tu conexión y actualiza.,Проверьте подключение и обновите список.
+Getting the list of mods,Obteniendo la lista de mods,Загрузка списка модов
+No mods match. Try another word or category.,Ningún mod coincide. Prueba otra palabra o categoría.,Ничего не найдено. Попробуйте другое слово или категорию.
+Sort: Most popular,Orden: más populares,Сначала популярные
+Sort: A to Z,Orden: de la A a la Z,По алфавиту
+Sort: Newest,Orden: más recientes,Сначала новые
+Refreshing the list,Actualizando la lista,Обновление списка
+All of these,Todos estos,Все из этого раздела
+Open {a},Abrir {a},Открыть {a}
+Try again,Reintentar,Повторить
+Dismiss,Descartar,Скрыть
+GitHub is busy. Try again in a minute.,GitHub está ocupado. Inténtalo en un minuto.,GitHub занят. Повторите через минуту.
+GitHub could not be reached. Check your connection and try again.,No se pudo acceder a GitHub. Comprueba tu conexión e inténtalo de nuevo.,GitHub недоступен. Проверьте подключение и повторите.
+Explorer,Explorador,Проводник
+Clothes,Ropa,Одежда
+Cutscenes,Cinemáticas,Катсцены
+Audio,Audio,Звук
+Text,Texto,Текст
+Shaders,Shaders,Шейдеры
+Map,Mapa,Карта
+Mining,Análisis,Анализ
+Your mod,Tu mod,Ваш мод
+Offset,Posición,Смещение
+Opening {a},Abriendo {a},Открытие: {a}
+Show more,Mostrar más,Показать ещё
+Earlier,Anterior,Назад
+Further,Siguiente,Далее
+Edit a copy,Editar una copia,Изменить копию
+Save a copy,Guardar una copia,Сохранить копию
+Original file,Archivo original,Исходный файл
+Show in Explorer,Mostrar en el Explorador,Показать в проводнике
+Files you edit or replace are kept here. The game’s archives stay as they are.,Aquí se guardan los archivos que editas o reemplazas. Los paquetes del juego se quedan como están.,"Здесь хранятся файлы, которые вы изменили или заменили. Архивы игры не меняются."
+Throw all away,Descartar todo,Удалить всё
+Take out,Quitar,Убрать
+"Nothing here yet. Choose a file in the list, then Edit a copy or Replace.",Aún no hay nada. Elige un archivo de la lista y pulsa Editar una copia o Reemplazar.,Пока пусто. Выберите файл в списке и нажмите «Изменить копию» или «Заменить».
+Installed archive mods,Mods de paquetes instalados,Установленные моды архивов
+None yet. A mod that changes files inside archives appears here after you install it.,Aún no hay ninguno. Los mods que cambian archivos dentro de paquetes aparecen aquí al instalarlos.,"Пока нет. Моды, которые меняют файлы внутри архивов, появятся здесь после установки."
+Back to the list,Volver a la lista,Назад к списку
+"Drag to orbit, right-drag to pan, scroll to zoom","Arrastra para girar, con el botón derecho para mover, rueda para acercar","Тяните, чтобы вращать; правой кнопкой — сдвигать; колесом — приближать"
+Parts,Piezas,Части
+Show all,Mostrar todo,Показать все
+{n} of {m} shown,{n} de {m} visibles,Показано {n} из {m}
+Archives,Paquetes,Архивы
+File types,Tipos de archivo,Типы файлов
+Changes,Cambios,Изменения
+Their names and classes come from the folders of the game’s own archives.,Sus nombres y clases salen de las carpetas de los paquetes del juego.,Их названия и классы взяты из папок архивов самой игры.
+Every person and animal model in the game.,Todos los modelos de personas y animales del juego.,Все модели людей и животных в игре.
+"Clothes, hair and the other parts characters are made of.","Ropa, pelo y las demás partes de los personajes.","Одежда, волосы и другие части персонажей."
+"Weapon models, with the parts that belong to them.","Modelos de armas, con las piezas que les corresponden.",Модели оружия и относящиеся к ним части.
+Every clip dictionary in the animation archives.,Todos los diccionarios de clips de los paquetes de animación.,Все словари клипов в архивах анимаций.
+Cutscene clips and the game’s videos.,Clips de cinemáticas y los vídeos del juego.,Клипы катсцен и видео игры.
+"Speech, music and effects.","Voces, música y efectos.","Речь, музыка и эффекты."
+"Every line the game shows, in every language it has.","Todas las líneas que muestra el juego, en todos sus idiomas.","Все строки, которые показывает игра, на всех её языках."
+Every effect the graphics card runs for the game.,Todos los efectos que la tarjeta gráfica ejecuta para el juego.,"Все эффекты, которые видеокарта выполняет для игры."
+The files that place the world and say what it is made of.,Los archivos que colocan el mundo y dicen de qué está hecho.,"Файлы, которые расставляют мир и описывают, из чего он состоит."
+Map files of rooms and buildings you can enter.,Archivos de mapa de habitaciones y edificios a los que puedes entrar.,"Файлы карты для комнат и зданий, куда можно войти."
+"How much of every archive has been read, and what is in it.",Cuánto se ha leído de cada paquete y qué contiene.,Сколько прочитано из каждого архива и что в нём.
+The map and everything placed in it,El mapa y todo lo que hay en él,"Карта и всё, что на ней размещено"
+"Speech, music and sound effects","Voces, música y efectos de sonido","Речь, музыка и звуковые эффекты"
+The game’s videos,Los vídeos del juego,Видео игры
+Where people and cars can go,Por dónde pueden ir personas y coches,Где могут ходить люди и ездить машины
+Programs for the graphics card,Programas para la tarjeta gráfica,Программы для видеокарты
+Textures shared by many models,Texturas que comparten muchos modelos,"Текстуры, общие для многих моделей"
+"Models for characters, vehicles and props","Modelos de personajes, vehículos y objetos","Модели персонажей, транспорта и предметов"
+The game’s scripts,Los scripts del juego,Скрипты игры
+Game data and text,Datos y texto del juego,Данные и текст игры
+Settings and shared data,Ajustes y datos compartidos,Настройки и общие данные
+Start-up data,Datos de inicio,Данные запуска
+World files loaded while you play,Archivos del mundo que se cargan mientras juegas,"Файлы мира, загружаемые во время игры"
+"Texture stores, sorted by what they are for","Almacenes de texturas, ordenados por su uso","Хранилища текстур, разложенные по назначению"
+The map and everything placed in it.,El mapa y todo lo que hay en él.,"Карта и всё, что на ней размещено."
+"Speech, music and sound effects.","Voces, música y efectos de sonido.","Речь, музыка и звуковые эффекты."
+The game’s videos.,Los vídeos del juego.,Видео игры.
+Where people and cars can go.,Por dónde pueden ir personas y coches.,Где могут ходить люди и ездить машины.
+Programs for the graphics card.,Programas para la tarjeta gráfica.,Программы для видеокарты.
+Textures shared by many models.,Texturas que comparten muchos modelos.,"Текстуры, общие для многих моделей."
+"Models for characters, vehicles and props.","Modelos de personajes, vehículos y objetos.","Модели персонажей, транспорта и предметов."
+The game’s scripts.,Los scripts del juego.,Скрипты игры.
+Game data and text.,Datos y texto del juego.,Данные и текст игры.
+Settings and shared data.,Ajustes y datos compartidos.,Настройки и общие данные.
+Start-up data.,Datos de inicio.,Данные запуска.
+World files loaded while you play.,Archivos del mundo que se cargan mientras juegas.,"Файлы мира, загружаемые во время игры."
+"Texture stores, sorted by what they are for.","Almacenes de texturas, ordenados por su uso.","Хранилища текстур, разложенные по назначению."
+Animations.,Animaciones.,Анимации.
+The game is read,El juego está leído,Игра прочитана
+{n} file(s) listed.,{n} {n:archivo en la lista|archivos en la lista}.,В списке {n} {n:файл|файла|файлов}.
+It opens straight away from now on.,A partir de ahora se abre al momento.,Теперь всё открывается сразу.
+Stop reading?,¿Dejar de leer?,Прервать чтение?
+What has been read so far is kept.,Lo que ya se ha leído se conserva.,Уже прочитанное сохраняется.
+Nyxara goes on from there next time.,Nyxara seguirá desde ahí la próxima vez.,В следующий раз Nyxara продолжит с этого места.
+Choose a file,Elige un archivo,Выберите файл
+You see what it looks like here.,Aquí ves cómo es.,"Здесь видно, как он выглядит."
+"You can save a copy, or edit it for a mod of your own.",Puedes guardar una copia o editarlo para tu propio mod.,Можно сохранить копию или изменить его для своего мода.
+Bytes,Bytes,Байты
+Names,Nombres,Имена
+Related,Relacionados,Связанные
+Group,Grupo,Группа
+Place,Lugar,Место
+Number,Número,Номер
+A copy is open,Se abrió una copia,Копия открыта
+Replaced in your mod,Reemplazado en tu mod,Заменено в вашем моде
+Copy saved,Copia guardada,Копия сохранена
+Original saved,Original guardado,Исходный файл сохранён
+These pictures can’t be shown. You can still save a copy.,"Estas imágenes no se pueden mostrar. Aun así, puedes guardar una copia.",Эти картинки нельзя показать. Но копию можно сохранить.
+There is no picture of this kind of file.,Este tipo de archivo no tiene vista previa.,Для таких файлов нет предпросмотра.
+Bytes shows what is in it.,Bytes muestra lo que contiene.,Вкладка «Байты» покажет его содержимое.
+"Bytes shows what is in it, and Names the words in it.","Bytes muestra lo que contiene y Nombres, sus palabras.","Вкладка «Байты» покажет его содержимое, а «Имена» — слова в нём."
+This file can’t be shown.,Este archivo no se puede mostrar.,Этот файл нельзя показать.
+Reading the bytes,Leyendo los bytes,Чтение байтов
+Looking for names,Buscando nombres,Поиск имён
+No readable names in this file.,No hay nombres legibles en este archivo.,В этом файле нет читаемых имён.
+Looking for related files,Buscando archivos relacionados,Поиск связанных файлов
+Nothing shares its name.,Nada comparte su nombre.,Файлов с таким же именем нет.
+Opening your game files,Abriendo los archivos del juego,Открытие файлов игры
+Nyxara reads everything here from your own copy of the game.,Nyxara lee todo esto de tu propia copia del juego.,Nyxara читает всё это из вашей копии игры.
+Reading your game once,Leyendo tu juego una sola vez,Однократное чтение игры
+"This takes a while the first time, because the archives are big.","La primera vez tarda un rato, porque los paquetes son grandes.",В первый раз это займёт время: архивы большие.
+{A} needs your game to be read once,{A}: hay que leer tu juego una vez,{A}: нужно один раз прочитать игру
+Nyxara reads every archive once and remembers it.,Nyxara lee cada paquete una vez y lo recuerda.,Nyxara читает каждый архив один раз и запоминает.
+After that this opens straight away.,Después esto se abre al momento.,После этого всё открывается сразу.
+Read the game,Leer el juego,Прочитать игру
+Folder,Carpeta,Папка
+Class,Clase,Класс
+Label,Etiqueta,Метка
+Gone,Ya no está,Удалён
+List saved,Lista guardada,Список сохранён
+Read everything again?,¿Leerlo todo de nuevo?,Прочитать всё заново?
+Nyxara already notices new and changed archives by itself.,Nyxara ya detecta sola los paquetes nuevos y cambiados.,Nyxara сама замечает новые и изменённые архивы.
+Do this only if something looks wrong.,Hazlo solo si algo parece ir mal.,"Делайте это, только если что-то не так."
+Reading,Leyendo,Чтение
+"Reading, {a}","Leyendo, {a}","Чтение, {a}"
+Read what changed,Leer lo que cambió,Прочитать изменения
+Up to date,Al día,Актуально
+Find in here,Buscar aquí,Искать здесь
+Filter by name,Filtrar por nombre,Фильтр по имени
+Find a line of text,Buscar una línea de texto,Найти строку текста
+Filter {a},Filtrar,Фильтр
+Everything here comes from your own game files.,Todo esto sale de los archivos de tu propio juego.,Всё здесь взято из файлов вашей игры.
+Nyxara reads the archives once and remembers what is in them.,Nyxara lee los paquetes una vez y recuerda lo que contienen.,Nyxara читает архивы один раз и запоминает их содержимое.
+The game stores numbers instead of most names.,El juego guarda números en lugar de la mayoría de los nombres.,Вместо большинства имён игра хранит числа.
+"Nyxara shows a name where it can be worked out, and the number where it can’t.","Nyxara muestra el nombre cuando se puede deducir, y el número cuando no.","Nyxara показывает имя, если его можно определить, иначе — число."
+Nyxara never changes the game’s archives.,Nyxara nunca cambia los paquetes del juego.,Nyxara никогда не меняет архивы игры.
+"What you edit becomes a mod of its own, which you can take out again.","Lo que editas pasa a ser un mod aparte, que puedes quitar.","Ваши изменения становятся отдельным модом, который можно убрать."
+Nothing here matches your filter.,Nada coincide con tu filtro.,По фильтру ничего не найдено.
+This folder is empty.,Esta carpeta está vacía.,Эта папка пуста.
+"{a}, changed","{a}, cambiado","{a}, изменён"
+"{a}, still the same as in the game","{a}, igual que en el juego","{a}, как в игре"
+Throw your changes away?,¿Descartar tus cambios?,Удалить ваши изменения?
+{n} file(s) in your mod will be deleted.,Se {n:eliminará|eliminarán} {n} {n:archivo|archivos} de tu mod.,Из вашего мода будет удалено: {n} {n:файл|файла|файлов}.
+Installed mods and your game stay as they are.,Los mods instalados y tu juego se quedan como están.,Установленные моды и игра не изменятся.
+Throw away,Descartar,Удалить
+Nothing has been changed yet,Aún no has cambiado nada,Пока ничего не изменено
+Save your changes in the files first.,Guarda antes tus cambios en los archivos.,Сначала сохраните изменения в файлах.
+Install your mod?,¿Instalar tu mod?,Установить ваш мод?
+It gets its own folder beside the game. Your archives aren’t touched.,Tendrá su propia carpeta junto al juego. Tus paquetes no se tocan.,У него будет своя папка рядом с игрой. Архивы не меняются.
+This can take a minute,Puede tardar un minuto,Это может занять минуту
+It works the next time you start the game.,Funcionará la próxima vez que inicies el juego.,Заработает при следующем запуске игры.
+The game uses its own files again.,El juego vuelve a usar sus propios archivos.,Игра снова использует свои файлы.
+Copy text,Copiar texto,Копировать текст
+Adding it up,Sumando,Подсчёт
+"Nothing has changed since the game was first read. After a game update, new and changed files are listed here.","No ha cambiado nada desde la primera lectura. Tras una actualización del juego, aquí verás los archivos nuevos y cambiados.",С первого чтения игры ничего не изменилось. После обновления игры здесь появятся новые и изменённые файлы.
+Opening the list,Abriendo la lista,Открытие списка
+Your game has no files of this kind that Nyxara can name.,Tu juego no tiene archivos de este tipo que Nyxara pueda nombrar.,В игре нет таких файлов с известными Nyxara именами.
+All languages,Todos los idiomas,Все языки
+Everything,Todo,Всё
+"{A:All languages,Everything}, {n}","{A}, {n}","{A}, {n}"
+Game version not listed,Versión del juego desconocida,Версия игры не указана
+read,leídos,прочитано
+files,archivos,файлов
+{n}% named,{n}% con nombre,{n}% с именами
+{n} name(s),{n} {n:nombre|nombres},{n} {n:имя|имени|имён}
+{n} archive(s) read,{n} {n:paquete leído|paquetes leídos},Прочитано {n} {n:архив|архива|архивов}
+{n} couldn’t be read,{n} no se pudieron leer,не прочитано: {n}
+{n} item(s),{n} {n:elemento|elementos},{n} {n:элемент|элемента|элементов}
+Not read yet,Sin leer,Ещё не прочитано
+This is not a model file.,Esto no es un archivo de modelo.,Это не файл модели.
+This model has no contents.,Este modelo está vacío.,Эта модель пуста.
+This model is damaged.,Este modelo está dañado.,Эта модель повреждена.
+Building the model,Montando el modelo,Построение модели
+The model could not be read.,No se pudo leer el modelo.,Не удалось прочитать модель.
+This file has no shape to show.,Este archivo no tiene ninguna forma que mostrar.,В этом файле нет формы для показа.
+This computer can’t show models. Turn on hardware acceleration in Settings.,Este ordenador no puede mostrar modelos. Activa la aceleración por hardware en Ajustes.,Этот компьютер не может показывать модели. Включите аппаратное ускорение в настройках.
+Rage Package File,Paquete RAGE,Архив RAGE
+Texture Store,Almacén de texturas,Хранилище текстур
+Texture Dictionary,Diccionario de texturas,Словарь текстур
+Texture,Textura,Текстура
+Model,Modelo,Модель
+Model Dictionary,Diccionario de modelos,Словарь моделей
+Fragment Model,Modelo por fragmentos,Фрагментная модель
+Sound Bank,Banco de sonido,Звуковой банк
+Application,Aplicación,Приложение
+Application Extension,Extensión de aplicación,Библиотека приложения
+XML Document,Documento XML,Документ XML
+JSON Document,Documento JSON,Документ JSON
+Text Document,Documento de texto,Текстовый документ
+Settings File,Archivo de ajustes,Файл настроек
+Binary Data,Datos binarios,Двоичные данные
+Game Data,Datos del juego,Данные игры
+Game Script,Script del juego,Скрипт игры
+Shader Data,Datos de shaders,Данные шейдеров
+Text Table,Tabla de texto,Таблица текста
+Map Data,Datos del mapa,Данные карты
+Map Placement,Colocación en el mapa,Размещение на карте
+Map Types,Tipos del mapa,Типы карты
+Collision,Colisión,Столкновения
+Clip Dictionary,Diccionario de clips,Словарь клипов
+Animation Scene,Escena de animación,Сцена анимации
+Navigation Mesh,Malla de navegación,Навигационная сетка
+Particle Effects,Efectos de partículas,Эффекты частиц
+Interface Movie,Película de interfaz,Ролик интерфейса
+Bink Video,Vídeo Bink,Видео Bink
+Parts Kit,Kit de piezas,Набор частей
+RAGE Object,Objeto RAGE,Объект RAGE
+Assault rifle,Fusil de asalto,Штурмовая винтовка
+Submachine gun,Subfusil,Пистолет-пулемёт
+Shotgun,Escopeta,Дробовик
+Pistol,Pistola,Пистолет
+Sniper rifle,Rifle de francotirador,Снайперская винтовка
+Machine gun,Ametralladora,Пулемёт
+Heavy weapon,Arma pesada,Тяжёлое оружие
+Explosive,Explosivo,Взрывчатка
+Ammunition,Munición,Боеприпасы
+Attachment,Accesorio,Обвес
+Kit,Kit,Набор
+Other,Otros,Другое
+Back,Atrás,Назад
+Up one level,Subir un nivel,На уровень выше
+Help,Ayuda,Справка
+Preview⁠,Vista,Вид
+"{a}, by {b}","{a}, de {b}","{a}, автор {b}"
+This needs at least two mods that are switched on.,Hacen falta al menos dos mods activados.,Нужно хотя бы два включённых мода.
+Series S,Series S,Series S
+Series X,Series X,Series X
+Choose a folder,Elige una carpeta,Выберите папку
+Where should Nyxara keep your mods?,¿Dónde debe guardar Nyxara tus mods?,Где Nyxara хранить ваши моды?
+Choose the folder with your save games,Elige la carpeta de tus partidas guardadas,Выберите папку с сохранениями
+Where does your browser save files?,¿Dónde guarda los archivos tu navegador?,Куда браузер сохраняет файлы?
+Programs,Programas,Программы
+Save this mod as a zip,Guardar este mod como zip,Сохранить мод в zip
+Zip files,Archivos zip,Файлы zip
+Choose a picture,Elige una imagen,Выберите картинку
+Pictures,Imágenes,Картинки
+Nyxara profiles,Perfiles de Nyxara,Профили Nyxara
+Choose a profile file,Elige un archivo de perfil,Выберите файл профиля
+Choose your game folder,Elige la carpeta del juego,Выберите папку игры
+Choose your mods folder,Elige tu carpeta de mods,Выберите папку модов
+Choose the folder of your launcher,Elige la carpeta de tu lanzador,Выберите папку лаунчера
+There is no category called {a},No hay ninguna categoría llamada {a},Нет категории {a}
+This mod isn't installed any more.,Este mod ya no está instalado.,Этот мод больше не установлен.
+Choose the files of your mod,Elige los archivos de tu mod,Выберите файлы вашего мода
+All files,Todos los archivos,Все файлы
+That file isn't there any more.,Ese archivo ya no está.,Этого файла больше нет.
+These mods don't share that file any more.,Estos mods ya no comparten ese archivo.,У этих модов больше нет этого общего файла.
+"Use letters, numbers, spaces, dots and dashes for a profile name, and start with a letter or a number.","Usa letras, números, espacios, puntos y guiones en el nombre del perfil, y empieza con una letra o un número.","Название профиля может содержать буквы, цифры, пробелы, точки и дефисы и должно начинаться с буквы или цифры."
+Close the game before you change profiles.,Cierra el juego antes de cambiar de perfil.,"Закройте игру, прежде чем менять профиль."
+The default profile keeps its name.,El perfil predeterminado conserva su nombre.,Профиль по умолчанию нельзя переименовать.
+You can duplicate it under another one.,Puedes duplicarlo con otro nombre.,Его можно дублировать под другим названием.
+That profile is gone.,Ese perfil ya no existe.,Этого профиля больше нет.
+That picture can't be used.,No se puede usar esa imagen.,Эту картинку нельзя использовать.
+"Try a PNG, JPG or WebP file.","Prueba con un archivo PNG, JPG o WebP.","Попробуйте файл PNG, JPG или WebP."
+The game closed after {n} second(s) (code {a}).,El juego se cerró a los {n} {n:segundo|segundos} (código {a}).,Игра закрылась через {n} {n:секунду|секунды|секунд} (код {a}).
+The game stopped with code {a}.,El juego se detuvo con el código {a}.,Игра остановилась с кодом {a}.
+This mod has no page.,Este mod no tiene página.,У этого мода нет страницы.
+That version isn't there any more.,Esa versión ya no está.,Этой версии больше нет.
+Check again.,Comprueba de nuevo.,Проверьте ещё раз.
+Nyxara looks for a file called {a}.,Nyxara busca un archivo llamado {a}.,Nyxara ищет файл {a}.
+ViceHook loader,Cargador de ViceHook,Загрузчик ViceHook
+Take your mods out of the game first.,Saca antes tus mods del juego.,Сначала уберите моды из игры.
+"Take your mods out of the game first, so Nyxara can note what the clean game looks like.",Saca antes tus mods del juego para que Nyxara pueda anotar cómo es el juego limpio.,"Сначала уберите моды из игры, чтобы Nyxara записала, как выглядит чистая игра."
+Use Take mods out of the game on the Mods page.,Usa «Sacar los mods del juego» en la página Mods.,Нажмите «Убрать моды из игры» на странице «Моды».
+That folder isn't set yet.,Esa carpeta aún no está configurada.,Эта папка ещё не задана.
+{a} isn't there any more.,{a} ya no está.,{a} больше нет на месте.
+The game did not stay open,El juego no siguió abierto,Игра сразу закрылась
+The game crashed,El juego falló,Игра дала сбой
+Save this list,Guardar esta lista,Сохранить этот список
+Spreadsheet,Hoja de cálculo,Таблица
+{n} row(s) in {a},{n} {n:fila|filas} en {a},{a}: {n} {n:строка|строки|строк}
+Where should the copy go?,¿Dónde guardo la copia?,Куда сохранить копию?
+Choose the file that replaces {a},Elige el archivo que reemplaza a {a},"Выберите файл, который заменит {a}"
+My archive mod,Mi mod de paquetes,Мой мод архивов
+Unverified Script,Script sin verificar,Непроверенный скрипт
+Unverified Binary,Programa sin verificar,Непроверенный двоичный файл
+{a} could not be fetched.,No se pudo obtener {a}.,Не удалось получить {a}.
+Its page does not say where the file is.,Su página no dice dónde está el archivo.,"На странице не указано, где находится файл."
+Add mods,Añadir mods,Добавить моды
+Mod archives,Archivos de mods,Архивы модов
+This mod isn't in the list any more.,Este mod ya no está en la lista.,Этого мода больше нет в списке.
+Refresh it.,Actualízala.,Обновите его.
+That isn't a GitHub project.,Eso no es un proyecto de GitHub.,Это не проект GitHub.
+{a} has no finished download on GitHub yet.,{a} aún no tiene ninguna descarga publicada en GitHub.,{a}: на GitHub пока нет готовой загрузки.
+{a} has no file for this on GitHub at the moment.,Ahora mismo {a} no tiene un archivo para esto en GitHub.,{a}: на GitHub сейчас нет подходящего файла.
+Choose that file again.,Elige ese archivo de nuevo.,Выберите этот файл ещё раз.
+Check for updates first.,Busca antes actualizaciones.,Сначала проверьте обновления.
+"Choose your game folder first, then add it again.",Elige antes la carpeta del juego y vuelve a añadirlo.,"Сначала выберите папку игры, затем добавьте его снова."
+"Choose your game folder first, then install it again.",Elige antes la carpeta del juego y vuelve a instalarlo.,"Сначала выберите папку игры, затем установите его снова."
+The reply from {a} was too large.,La respuesta de {a} era demasiado grande.,Ответ от {a} слишком большой.
+The list is not in a supported format.,La lista no tiene un formato compatible.,Формат списка не поддерживается.
+{a} sent Nyxara to another website.,{a} envió a Nyxara a otro sitio web.,{a}: попытка перенаправить Nyxara на другой сайт.
+This folder does not contain {a}.,Esta carpeta no contiene {a}.,В этой папке нет {a}.
+This folder does not exist: {a},Esta carpeta no existe: {a},Этой папки нет: {a}
+It goes into the game as soon as you choose your game folder.,Entrará en el juego en cuanto elijas la carpeta del juego.,"Он попадёт в игру, как только вы выберете папку игры."
+Give your mod a name.,Ponle un nombre a tu mod.,Дайте моду название.
+You already have a mod called {a}.,Ya tienes un mod llamado {a}.,У вас уже есть мод {a}.
+There is no earlier version of this mod to go back to.,No hay una versión anterior de este mod a la que volver.,Прежней версии этого мода нет.
+Choose an empty folder for your mod library.,Elige una carpeta vacía para tu biblioteca de mods.,Выберите пустую папку для библиотеки модов.
+The library cannot be inside the game folder or the current library.,La biblioteca no puede estar dentro de la carpeta del juego ni de la biblioteca actual.,Библиотека не может находиться внутри папки игры или текущей библиотеки.
+"Not every file was copied, so the old library is still in use.","No se copiaron todos los archivos, así que se sigue usando la biblioteca anterior.","Скопированы не все файлы, поэтому используется прежняя библиотека."
+There is no earlier setup to go back to.,No hay una configuración anterior a la que volver.,Возвращаться не к чему.
+Your mod storage folder is missing: {a}.,Falta la carpeta donde se guardan tus mods: {a}.,Папка с вашими модами не найдена: {a}.
+"Reconnect that drive, then start Nyxara again.",Vuelve a conectar esa unidad e inicia Nyxara de nuevo.,Подключите этот диск и запустите Nyxara снова.
+"Your mods could not be switched off, because a program still uses them.",No se pudieron desactivar tus mods porque un programa aún los usa.,Не удалось отключить моды: их ещё использует другая программа.
+"Close the game and its launcher, then try again.",Cierra el juego y su lanzador e inténtalo de nuevo.,"Закройте игру и лаунчер, затем повторите."
+"Your mods are in {a}, and {b} exists as well.","Tus mods están en {a}, y {b} también existe.","Ваши моды находятся в {a}, но {b} тоже существует."
+Move what you need into one of them.,Mueve lo que necesites a una de las dos.,Перенесите нужное в одну из этих папок.
+{a} changed since you chose.,{a} cambió desde que elegiste.,{a}: файл изменился после вашего выбора.
+Choose again on the Conflicts page.,Elige de nuevo en la página Conflictos.,Выберите снова на странице «Конфликты».
+The mods folder is not set.,La carpeta de mods no está configurada.,Папка модов не задана.
+The game folder is not writable.,No se puede escribir en la carpeta del juego.,Нет прав на запись в папку игры.
+"Start Nyxara as administrator, or move the game out of Program Files.",Inicia Nyxara como administrador o saca el juego de Archivos de programa.,Запустите Nyxara от имени администратора или перенесите игру из Program Files.
+The folder of your launcher is not writable: {a},No se puede escribir en la carpeta de tu lanzador: {a},Нет прав на запись в папку лаунчера: {a}
+The mods folder is not writable: {a},No se puede escribir en la carpeta de mods: {a},Нет прав на запись в папку модов: {a}
+The folder of the program that runs your game is not set.,La carpeta del programa que ejecuta tu juego no está configurada.,"Папка программы, которая запускает игру, не задана."
+Deploy failed ({a}); everything was put back.,No se pudieron aplicar los cambios ({a}); todo se dejó como estaba.,Не удалось применить изменения ({a}); всё возвращено как было.
+This file is not on GitHub.,Este archivo no está en GitHub.,Этого файла нет на GitHub.
+GitHub sent the download to another website.,GitHub envió la descarga a otro sitio web.,GitHub перенаправил загрузку на другой сайт.
+GitHub sent an unexpected reply.,GitHub envió una respuesta inesperada.,GitHub прислал неожиданный ответ.
+GitHub answered {a}.,GitHub respondió {a}.,Ответ GitHub: {a}.
+The download stopped early.,La descarga se interrumpió.,Загрузка прервалась.
+Try again.,Inténtalo de nuevo.,Попробуйте ещё раз.
+"The downloaded file does not match the one on GitHub, so it was deleted.","El archivo descargado no coincide con el de GitHub, así que se borró.","Скачанный файл не совпадает с файлом на GitHub, поэтому он удалён."
+This file is larger than 8 GB.,Este archivo ocupa más de 8 GB.,Этот файл больше 8 ГБ.
+"This archive is for GTA V, not GTA VI.","Este paquete es para GTA V, no para GTA VI.","Этот архив для GTA V, а не для GTA VI."
+This archive is for Red Dead Redemption 2.,Este paquete es para Red Dead Redemption 2.,Этот архив для Red Dead Redemption 2.
+This file is cut short.,Este archivo está incompleto.,Этот файл неполный.
+Download it again.,Descárgalo de nuevo.,Скачайте его заново.
+This script is empty.,Este script está vacío.,Этот скрипт пуст.
+This is not a text script.,Esto no es un script de texto.,Это не текстовый скрипт.
+In the right place.,En el lugar correcto.,На нужном месте.
+Move out of the game,Sacar del juego,Убрать из игры
+This is not a Windows plugin.,Esto no es un plugin de Windows.,Это не плагин Windows.
+The download may have gone wrong.,Puede que la descarga fallara.,"Возможно, загрузка не удалась."
+"This plugin is not 64-bit, so the game cannot load it.","Este plugin no es de 64 bits, así que el juego no puede cargarlo.","Этот плагин не 64-битный, игра не сможет его загрузить."
+"This is a program, not a plugin.","Esto es un programa, no un plugin.","Это программа, а не плагин."
+This is not a GTA VI archive.,Esto no es un paquete de GTA VI.,Это не архив GTA VI.
+"Still packed, so the game cannot use it.","Sigue comprimido, así que el juego no puede usarlo.","Не распакован, игра не может его использовать."
+Scripts need a folder of their own inside scripts.,Los scripts necesitan su propia carpeta dentro de scripts.,Скриптам нужна своя папка внутри scripts.
+In the game folder.,En la carpeta del juego.,В папке игры.
+"A library beside the game, such as an upscaler.","Una biblioteca junto al juego, como un reescalador.","Библиотека рядом с игрой, например апскейлер."
+It can stay here.,Puede quedarse aquí.,Может оставаться здесь.
+Plugins are only loaded from the mods folder itself.,Los plugins solo se cargan directamente desde la carpeta de mods.,Плагины загружаются только прямо из папки модов.
+Your launcher loads plugins from its mods folder.,Tu lanzador carga los plugins desde su carpeta de mods.,Лаунчер загружает плагины из своей папки модов.
+Plugins are only loaded from the game folder itself.,Los plugins solo se cargan directamente desde la carpeta del juego.,Плагины загружаются только прямо из папки игры.
+The game does not look for archives here.,El juego no busca paquetes aquí.,Игра не ищет здесь архивы.
+This file could not be read: {a},No se pudo leer este archivo: {a},Не удалось прочитать этот файл: {a}
+{n} libraries,{n} {n:biblioteca|bibliotecas},{n} {n:библиотека|библиотеки|библиотек}
+{a} that a mod needs here.,{a} que un mod necesita aquí.,{a}: нужно моду именно здесь.
+Move Network,Red de movimiento,Сеть движений
+Cover Points,Puntos de cobertura,Точки укрытия
+Height Data,Datos de altura,Данные высот
+Meta Document,Documento meta,Документ Meta
+Alignment Chunk,Bloque de alineación,Блок выравнивания
+Finding the vehicles,Buscando los vehículos,Поиск транспорта
+Finding the characters,Buscando los personajes,Поиск персонажей
+Finding the clothes,Buscando la ropa,Поиск одежды
+Finding the weapons,Buscando las armas,Поиск оружия
+Listing the animations,Listando las animaciones,Составление списка анимаций
+Listing the cutscenes,Listando las cinemáticas,Составление списка катсцен
+Finding the sound banks,Buscando los bancos de sonido,Поиск звуковых банков
+Reading the text,Leyendo el texto,Чтение текста
+Reading the shaders,Leyendo los shaders,Чтение шейдеров
+Finding the map,Buscando el mapa,Поиск карты
+Finding the interiors,Buscando los interiores,Поиск интерьеров
+Reading the whole game,Leyendo todo el juego,Чтение всей игры
+Working out the file names.,Deduciendo los nombres de los archivos.,Определение имён файлов.
+"This takes a few minutes, once.","Tarda unos minutos, una sola vez.","Это займёт несколько минут, один раз."
+Reading every text table of {a},Leyendo todas las tablas de texto de {a},Чтение всех таблиц текста: {a}
+Reading every text table of {a}: {n} of {m},Leyendo las tablas de texto de {a}: {n} de {m},"Чтение таблиц текста, {a}: {n} из {m}"
+Reading {a}: finding its files,Leyendo {a}: buscando sus archivos,Чтение {a}: поиск файлов
+"{a}: unsupported format (use .zip, .7z, .rar or a folder)","{a}: formato no compatible (usa .zip, .7z, .rar o una carpeta)","{a}: формат не поддерживается (нужен .zip, .7z, .rar или папка)"
+Choose what to install from this archive.,Elige qué instalar de este archivo.,"Выберите, что установить из этого архива."
+{a} does not exist,{a} no existe,{a} не существует
+Archive contains a symlink ({a}); rejected,El archivo contiene un enlace simbólico ({a}) y se rechazó,Архив содержит символическую ссылку ({a}) и отклонён
+Folder contains a symlink ({a}); rejected,La carpeta contiene un enlace simbólico ({a}) y se rechazó,Папка содержит символическую ссылку ({a}) и отклонена
+Archive expands beyond the configured size limit (zip bomb?),El archivo ocupa demasiado al descomprimirse (¿bomba zip?),"При распаковке архив слишком большой (возможно, zip-бомба)"
+Archive expands beyond the configured size limit,El archivo ocupa demasiado al descomprimirse,При распаковке архив слишком большой
+Folder exceeds the configured size limit,La carpeta es demasiado grande,Папка слишком большая
+Unsafe archive entry rejected: {a},Se rechazó una entrada peligrosa del archivo: {a},Отклонён опасный путь в архиве: {a}
+Windows needs WinRAR or 7-Zip to open this .rar file.,Windows necesita WinRAR o 7-Zip para abrir este archivo .rar.,"Чтобы открыть этот .rar, Windows нужен WinRAR или 7-Zip."
+"Install one of them, or unpack the file yourself and drop the folder here.",Instala uno de ellos o descomprime el archivo y suelta la carpeta aquí.,Установите одну из этих программ или распакуйте файл сами и перетащите папку сюда.
+Mod maps two files onto the same path: {a},El mod pone dos archivos en la misma ruta: {a},Мод кладёт два файла по одному пути: {a}
+Install it in the RPF Manager.,Instálalo en el Gestor RPF.,Установите его в менеджере RPF.
+Nothing installable found in this archive.,Este archivo no contiene nada que se pueda instalar.,В этом архиве нечего устанавливать.
+"Every file of this mod was left out, so there is nothing to install.","Se omitieron todos los archivos de este mod, así que no hay nada que instalar.","Все файлы этого мода пропущены, устанавливать нечего."
+Game folder not set,La carpeta del juego no está configurada,Папка игры не задана
+{a} not found in the game folder,No se encontró {a} en la carpeta del juego,{a} не найден в папке игры
+No clean baseline recorded (Game > Check files),No hay registro del juego limpio (Juego > Comprobar archivos),Чистая игра не записана (Игра > Проверить файлы)
+Active profile differs from what is deployed - press Deploy first,El perfil activo no coincide con lo que hay en el juego: pulsa antes Aplicar,"Активный профиль отличается от того, что в игре: сначала нажмите «Применить»"
+The game was updated after your archive mods were installed.,El juego se actualizó después de instalar tus mods de paquetes.,Игра обновилась после установки модов архивов.
+Install them again in the RPF Manager,Instálalos de nuevo en el Gestor RPF,Установите их снова в менеджере RPF
+Game build changed since baseline ({a} -> {b}); script mods are held back until marked compatible,El juego cambió de versión ({a} -> {b}); los scripts se retienen hasta que los marques como que funcionan,"Версия игры изменилась ({a} -> {b}); скрипты придержаны, пока вы не отметите их рабочими"
+"The game is an Xbox program, so Windows cannot start it by itself.","El juego es un programa de Xbox, así que Windows no puede iniciarlo por sí solo.","Игра — программа для Xbox, поэтому Windows сама не может её запустить."
+"Choose the program that runs it, such as victory.exe, darner.exe, larp.exe or vodka.exe.","Elige el programa que la ejecuta, como victory.exe, darner.exe, larp.exe o vodka.exe.","Выберите программу, которая её запускает: victory.exe, darner.exe, larp.exe или vodka.exe."
+"Archive loader, used by the RPF Manager","Cargador de paquetes, lo usa el Gestor RPF","Загрузчик архивов, его использует менеджер RPF"
+Script hook or loader,Script hook o cargador,Script Hook или загрузчик
+"System DLL replacement, usually an ASI loader","Reemplazo de una DLL del sistema, suele ser un cargador ASI","Замена системной DLL, обычно это загрузчик ASI"
+{a} upscaling file,Archivo de reescalado {a},Файл апскейлинга {a}
+ASI plugin,Plugin ASI,Плагин ASI
+No release notes.,Sin notas de la versión.,Нет описания версии.
+{a} cannot be merged,{a} no se puede combinar,{a} нельзя объединить
+{a} is too large to merge,{a} es demasiado grande para combinarlo,{a} слишком большой для объединения
+{a} from {b} is not a plain UTF-8 XML file,{a} de {b} no es un archivo XML en UTF-8,{a} из {b} не является XML-файлом в UTF-8
+{a} from {b} is not valid XML: {c},{a} de {b} no es XML válido: {c},{a} из {b} — неверный XML: {c}
+{a} from {b} has a different structure,{a} de {b} tiene otra estructura,{a} из {b} имеет другую структуру
+{a} from {b} is not a readable INI file,{a} de {b} no es un archivo INI legible,{a} из {b} не читается как INI
+Not in this one,No está en este,Здесь этого нет
+Invalid profile name {a},Nombre de perfil no válido: {a},Недопустимое название профиля: {a}
+Profile {a} already exists,Ya existe el perfil {a},Профиль {a} уже существует
+Not a profile file,No es un archivo de perfil,Это не файл профиля
+Needs ViceHook,Necesita ViceHook,Нужен ViceHook
+"The files are in place, but ViceHook has to load them, and it is not in your mods folder.","Los archivos están en su sitio, pero debe cargarlos ViceHook y no está en tu carpeta de mods.","Файлы на месте, но их должен загрузить ViceHook, а его нет в папке модов."
+Needs a starter,Necesita un iniciador,Нужен загрузчик
+This build of larp does not load mods by itself.,Esta versión de larp no carga mods por sí sola.,Эта сборка larp сама не загружает моды.
+A small file from ViceHook beside larp.exe does that.,Lo hace un pequeño archivo de ViceHook junto a larp.exe.,Это делает небольшой файл ViceHook рядом с larp.exe.
+"Lua mods are run by ViceMenu, which comes with ViceHook.","Los mods de Lua los ejecuta ViceMenu, que viene con ViceHook.","Моды Lua запускает ViceMenu, который входит в ViceHook."
+It is not in your mods folder.,No está en tu carpeta de mods.,Его нет в папке модов.
+{a} runs your game,{a} ejecuta tu juego,{a} запускает игру
+Not chosen yet.,Aún sin elegir.,Ещё не выбрано.
+Launch needs it,Hace falta para iniciar,Нужно для запуска
+Lua mods,Mods de Lua,Моды Lua
+"This mod only works beside the program that runs your game, and Nyxara does not know yet where that is.","Este mod solo funciona junto al programa que ejecuta tu juego, y Nyxara aún no sabe dónde está.","Этот мод работает только рядом с программой, которая запускает игру, а Nyxara ещё не знает, где она."
+"Every file is in place, and what loads it is there.",Todos los archivos están en su sitio y lo que los carga también.,"Все файлы на месте, загрузчик тоже."
+"The files are in your game folder, but nothing there loads plugins.","Los archivos están en la carpeta del juego, pero nada allí carga plugins.","Файлы в папке игры, но загружать плагины там нечему."
+"If another program runs your game, choose its mods folder in Settings.","Si otro programa ejecuta tu juego, elige su carpeta de mods en Ajustes.","Если игру запускает другая программа, выберите её папку модов в настройках."
+Needs {a},Necesita {a},Нужен {a}
+{a} is taken,{a} está ocupado,{a} уже занят
+"Another program already has its own {a} beside your launcher, such as an upscaler.","Otro programa ya tiene su propio {a} junto a tu lanzador, como un reescalador.","Рядом с лаунчером уже есть {a} другой программы, например апскейлера."
+"Nyxara does not replace it, so this mod is not in the game.","Nyxara no lo reemplaza, así que este mod no está en el juego.","Nyxara его не заменяет, поэтому этого мода нет в игре."
+{a} is no longer where Nyxara put it.,{a} ya no está donde lo puso Nyxara.,"{a} больше нет там, куда его положила Nyxara."
+Your antivirus may have removed it.,Puede que lo haya eliminado tu antivirus.,"Возможно, его удалил антивирус."
+{a} is not the file that Nyxara put there.,{a} no es el archivo que puso Nyxara.,"{a} — не тот файл, который положила Nyxara."
+"{a} cannot start without {b}, which this computer does not have.","{a} no puede iniciarse sin {b}, que no está en este ordenador.","{a} не запустится без {b}, а на этом компьютере его нет."
+Not there.,No está.,Нет на месте.
+Needed for {a},Hace falta para {a},Нужно для {a}
+Choose the game folder that contains {a} first.,Elige antes la carpeta del juego que contiene {a}.,"Сначала выберите папку игры, в которой есть {a}."
+This file is too large to show here.,Este archivo es demasiado grande para mostrarlo aquí.,"Этот файл слишком большой, чтобы показать его здесь."
+This file is too large for a preview.,Este archivo es demasiado grande para la vista previa.,Этот файл слишком большой для предпросмотра.
+You can still save a copy.,"Aun así, puedes guardar una copia.",Но копию можно сохранить.
+This file is too large to search for names.,Este archivo es demasiado grande para buscar nombres.,Этот файл слишком большой для поиска имён.
+This file is not in an archive.,Este archivo no está en un paquete.,Этот файл не в архиве.
+"To change it, make a mod that holds your own version of it.","Para cambiarlo, crea un mod con tu propia versión.","Чтобы изменить его, создайте мод со своей версией."
+A texture store takes .png and .dds files.,Un almacén de texturas admite archivos .png y .dds.,Хранилище текстур принимает файлы .png и .dds.
+Choose the mods folder of the program that runs your game first.,Elige antes la carpeta de mods del programa que ejecuta tu juego.,"Сначала выберите папку модов программы, которая запускает игру."
+You can do that in Settings.,Puedes hacerlo en Ajustes.,Это можно сделать в настройках.
+Nothing has been changed yet.,Aún no se ha cambiado nada.,Пока ничего не изменено.
+Edit or replace a file first.,Edita o reemplaza antes un archivo.,Сначала измените или замените файл.
+The archive could not be read.,No se pudo leer el paquete.,Не удалось прочитать архив.
+This is not an archive mod.,Esto no es un mod de paquetes.,Это не мод архивов.
+Add it on the Mods page instead.,Añádelo en la página Mods.,Добавьте его на странице «Моды».
+Choose the folder that holds your save games.,Elige la carpeta que contiene tus partidas.,"Выберите папку, где лежат сохранения."
+That folder is too broad.,Esa carpeta es demasiado general.,Эта папка слишком общая.
+Choose the save folder itself.,Elige la propia carpeta de partidas.,Выберите саму папку сохранений.
+The save folder is larger than 4 GB.,La carpeta de partidas ocupa más de 4 GB.,Папка сохранений больше 4 ГБ.
+Check that it is the right folder.,Comprueba que sea la carpeta correcta.,"Проверьте, та ли это папка."
+The save games could not be copied safely.,No se pudieron copiar las partidas con seguridad.,Не удалось безопасно скопировать сохранения.
+Nothing was changed.,No se cambió nada.,Ничего не изменено.
+The save folder cannot overlap with {a}.,La carpeta de partidas no puede coincidir con {a}.,Папка сохранений не должна пересекаться с {a}.
+"The save folder contains a link ({a}), so it was left alone.","La carpeta de partidas contiene un enlace ({a}), así que no se tocó.","Папка сохранений содержит ссылку ({a}), поэтому она не тронута."
+That code doesn't look right.,Ese código no parece correcto.,Код выглядит неверным.
+"Copy the whole code, from NYX- to the end.","Copia el código entero, desde NYX- hasta el final.","Скопируйте код целиком, от NYX- до конца."
+Credential Access,Acceso a contraseñas,Доступ к паролям
+Network Access,Acceso a la red,Доступ к сети
+Invalid or unreadable PE,Programa dañado o ilegible,Повреждённая или нечитаемая программа
+This release is missing Nyxara.exe or its SHA256SUMS.txt file.,A esta versión le falta Nyxara.exe o su archivo SHA256SUMS.txt.,В этой версии нет Nyxara.exe или файла SHA256SUMS.txt.
+Downloaded Nyxara.exe failed SHA-256 verification.,El Nyxara.exe descargado no superó la comprobación SHA-256.,Скачанный Nyxara.exe не прошёл проверку SHA-256.
+No public latest release is accessible for {a}.,No hay ninguna versión pública disponible de {a}.,Нет доступной публичной версии {a}.
+The repository may be private or have no published releases.,El repositorio puede ser privado o no tener versiones publicadas.,Репозиторий может быть закрытым или без опубликованных версий.
+Browse versions at {a},Consulta las versiones en {a},Список версий: {a}
+The game executable changed while it was being backed up.,El programa del juego cambió mientras se copiaba.,Программа игры изменилась во время копирования.
+That backup no longer exists.,Esa copia ya no existe.,Этой копии больше нет.
+"That backup is damaged, so it was not restored.","Esa copia está dañada, así que no se restauró.",Эта копия повреждена и не восстановлена.
+The restored copy did not match the backup.,La copia restaurada no coincide con la original.,Восстановленный файл не совпал с копией.
+The page stopped (code {a}).,La página se detuvo (código {a}).,Страница остановилась (код {a}).
+Nyxara stays here.,Nyxara se queda aquí.,Nyxara остаётся здесь.
+"Choose Quit to close it, or turn this off in Settings.","Elige Salir para cerrarla, o desactiva esto en Ajustes.","Выберите «Выйти», чтобы закрыть её, или отключите это в настройках."
+Nyxara is already open.,Nyxara ya está abierta.,Nyxara уже открыта.
+Your library could not be read,No se pudo leer tu biblioteca,Не удалось прочитать библиотеку
+Open Nyxara,Abrir Nyxara,Открыть Nyxara
+Where is {a}?,¿Dónde está {a}?,Где {a}?
+What to do with {a},Qué hacer con {a},Что делать с {a}
+Part {n},Pieza {n},Часть {n}
+Show {a},Mostrar {a},Показать {a}
+Model. Drag or use the arrow keys to turn it.,Modelo. Arrástralo o usa las flechas para girarlo.,"Модель. Тяните или нажимайте стрелки, чтобы вращать."
+"{n} of {m} mods on, {a} error(s), {b} warning(s)","{n} de {m} mods activados, errores: {a}, avisos: {b}","Включено модов: {n} из {m}, ошибок: {a}, предупреждений: {b}"
+Ctrl,Ctrl,Ctrl
+Esc,Esc,Esc
+Open the RPF Manager and install an archive mod again to add it.,Abre el Gestor RPF e instala de nuevo un mod de paquetes para añadirlo.,"Откройте менеджер RPF и снова установите мод архивов, чтобы добавить его."
+Needs your launcher,Necesita tu lanzador,Нужен ваш лаунчер
+Your list of mods is damaged. Start with a new one?,Tu lista de mods está dañada. ¿Empezar una nueva?,Список модов повреждён. Начать новый?
+Save this profile,Guardar este perfil,Сохранить этот профиль
+Profile options,Opciones del perfil,Действия с профилем
+More ways to launch,Más formas de iniciar,Другие способы запуска
+More actions,Más acciones,Другие действия
+"Move {a}. Drag, or use the up and down arrow keys",Mover {a}. Arrastra o usa las flechas arriba y abajo,Переместить {a}. Перетащите или нажимайте стрелки вверх и вниз
+Turn on {a},Activar {a},Включить {a}
+Profile code,Código del perfil,Код профиля
+Profile download,Descarga del perfil,Загрузка профиля
+Save as a file,Guardar como archivo,Сохранить в файл
+File check,Comprobación de archivos,Проверка файлов
+Mod details,Detalles del mod,Сведения о моде
+Install {a},Instalar {a},Установить {a}
+Main game folder,Carpeta principal del juego,Главная папка игры
+Settings sections,Secciones de ajustes,Разделы настроек
+Location,Ubicación,Расположение
+Filter,Filtrar,Фильтр
+Finished,Terminado,Готово
+English,Inglés,Английский
+Spanish,Español,Испанский
+Russian,Ruso,Русский
+American,Inglés (EE. UU.),Английский (США)
+British,Inglés (Reino Unido),Английский (Великобритания)
+French,Francés,Французский
+German,Alemán,Немецкий
+Italian,Italiano,Итальянский
+Polish,Polaco,Польский
+Portuguese,Portugués,Португальский
+Brazilian,Portugués (Brasil),Португальский (Бразилия)
+Mexican,Español (México),Испанский (Мексика)
+Japanese,Japonés,Японский
+Korean,Coreano,Корейский
+Chinese,Chino,Китайский
+Coupes,Cupés,Купе
+Compacts,Compactos,Компактные
+Sedans,Sedanes,Седаны
+Muscle,Muscle cars,Маслкары
+Sports,Deportivos,Спортивные
+Super,Superdeportivos,Суперкары
+Vans,Furgonetas,Фургоны
+Cycles,Bicicletas,Велосипеды
+Helicopters,Helicópteros,Вертолёты
+Planes,Aviones,Самолёты
+Military,Militares,Военные
+Commercial,Comerciales,Грузовые
+Industrial,Industriales,Промышленные
+Service,Servicio,Служебные
+Utility,Utilitarios,Вспомогательные
+Trailers,Remolques,Прицепы
+Wheels,Ruedas,Колёса
+Female,Mujer,Женские
+Male,Hombre,Мужские
+Animals,Animales,Животные
+"by {a}, {A}","de {a}, {A}","автор {a}, {A}"
+Add your first mod,Añade tu primer mod,Добавьте свой первый мод
+Clear search,Borrar búsqueda,Очистить поиск
+Log,Registro,Журнал
+{n} star(s),{n} {n:estrella|estrellas},{n} {n:звезда|звезды|звёзд}
+from {a},de {a},из {a}
+Filter by category,Filtrar por categoría,Фильтр по категории
+Show install progress,Mostrar el progreso de la instalación,Показать ход установки
+Install progress,Progreso de la instalación,Ход установки
+"0 of 0 mods on, 0 errors, 0 warnings","0 de 0 mods activados, 0 errores, 0 avisos","Включено модов: 0 из 0, ошибок: 0, предупреждений: 0"
+Duplicate profile,Duplicar perfil,Дублировать профиль
+Get a shared profile,Obtener un perfil compartido,Получить общий профиль
+Rename profile,Cambiar el nombre del perfil,Переименовать профиль
+Share profile,Compartir perfil,Поделиться профилем
+Switch profile,Cambiar de perfil,Сменить профиль
+{a} and {n} more,{a} y {n} más,{a} и ещё {n}
+Added to your list,Añadido a tu lista,Добавлено в ваш список
+No longer in your mods folder,Ya no está en tu carpeta de mods,Больше нет в папке модов
+Find its page,Buscar su página,Найти его страницу
+Choose another page,Elegir otra página,Выбрать другую страницу
+Which mod is {a}?,¿Qué mod es {a}?,Какой это мод: {a}?
+"Type its name as the mod site has it, or paste the address of its page.",Escribe su nombre como aparece en el sitio de mods o pega la dirección de su página.,"Введите название, как на сайте модов, или вставьте адрес его страницы."
+Name or address,Nombre o dirección,Название или адрес
+Search,Buscar,Найти
+No page found,No se encontró ninguna página,Страница не найдена
+The mod sites in Browse have nothing under that name.,Los sitios de mods de Explorar no tienen nada con ese nombre.,На сайтах модов из каталога ничего нет под таким названием.
+Search again,Buscar de nuevo,Искать ещё раз
+Which page is it?,¿Qué página es?,Какая это страница?
+"Nyxara shows the name, picture and description from there.","Nyxara muestra el nombre, la imagen y la descripción de esa página.","Nyxara покажет название, картинку и описание оттуда."
+None of these,Ninguna de estas,Ни одна из них
+Use this page,Usar esta página,Использовать эту страницу
+Page found,Página encontrada,Страница найдена
+No page is used,No se usa ninguna página,Страница не используется
+The page of this mod could not be read.,No se pudo leer la página de este mod.,Не удалось прочитать страницу этого мода.
+Try again later.,Inténtalo más tarde.,Попробуйте позже.
+Whole map,Mapa completo,Вся карта
+From above,Desde arriba,Сверху
+On foot,A pie,Пешком
+"Find a model, or go to x, y, z","Busca un modelo o ve a x, y, z","Найти модель или перейти к x, y, z"
+Go there,Ir ahí,Перейти туда
+No model on the map has that name.,Ningún modelo del mapa tiene ese nombre.,На карте нет модели с таким названием.
+Record video,Grabar vídeo,Записать видео
+Stop recording,Detener grabación,Остановить запись
+Map files,Archivos del mapa,Файлы карты
+Show the map,Mostrar el mapa,Показать карту
+Show on the map,Mostrar en el mapa,Показать на карте
+Scene,Escena,Сцена
+Installed on {A}.,Instalado el {A}.,Установлен {A}.
+Hour,Hora,Час
+Time,Hora del día,Время суток
+Dawn,Amanecer,Рассвет
+Morning,Mañana,Утро
+Noon,Mediodía,Полдень
+Afternoon,Tarde,День
+Night,Noche,Ночь
+Weather,Tiempo,Погода
+Cloudy,Nublado,Облачно
+Foggy,Niebla,Туман
+Stormy,Tormenta,Гроза
+Show,Mostrar,Показывать
+Sea,Mar,Море
+Shadows,Sombras,Тени
+Lights,Luces,Огни
+Navigation mesh,Malla de navegación,Навигационная сетка
+Surfaces,Superficies,Поверхности
+Lit,Iluminado,С освещением
+Lit (textures and lights),Iluminado (texturas y luces),С освещением (текстуры и свет)
+Textures only,Solo texturas,Только текстуры
+Levels of detail,Niveles de detalle,Уровни детализации
+Surface directions,Direcciones de las superficies,Направления поверхностей
+Wireframe,Malla de alambre,Каркас
+Movement,Movimiento,Движение
+Detail,Detalle,Детализация
+Speed,Velocidad,Скорость
+Opening the map,Abriendo el mapa,Открываем карту
+The map has not been built yet.,El mapa aún no se ha creado.,Карта ещё не построена.
+The map has not been built yet,El mapa aún no se ha creado,Карта ещё не построена
+"Map of the game. Use W, A, S and D to fly, and drag to look around.","Mapa del juego. Usa W, A, S y D para volar y arrastra para mirar.","Карта игры. Летайте клавишами W, A, S и D, тяните мышью, чтобы осмотреться."
+"W A S D to fly, Q and E for down and up, Shift for faster. Drag to look, click a part to see what it is.","W A S D para volar, Q y E para bajar y subir, Mayús para ir más rápido. Arrastra para mirar, haz clic en una parte para ver qué es.","W A S D — лететь, Q и E — вниз и вверх, Shift — быстрее. Тяните, чтобы осмотреться, щёлкните по объекту, чтобы узнать, что это."
+{n} placements have no model of their own.,{n} posiciones no tienen un modelo propio.,{n} размещений не имеют своей модели.
+This computer can’t show the map. Turn on hardware acceleration in Settings.,Este equipo no puede mostrar el mapa. Activa la aceleración por hardware en Ajustes.,Этот компьютер не может показать карту. Включите аппаратное ускорение в настройках.
+This computer can’t record videos.,Este equipo no puede grabar vídeos.,Этот компьютер не может записывать видео.
+The video could not be kept.,No se pudo guardar el vídeo.,Не удалось сохранить видео.
+Shown as,Se muestra como,Показано как
+Distance,Distancia,Расстояние
+Drawn up to,Se dibuja hasta,Видно до
+Placed by,Colocado por,Размещено файлом
+Full detail,Detalle completo,Полная детализация
+Low detail,Detalle bajo,Низкая детализация
+Distance {n},Distancia {n},Дальний план {n}
+Find model,Buscar modelo,Найти модель
+Save texture,Guardar textura,Сохранить текстуру
+Save raw,Guardar original,Сохранить исходный файл
+Export model,Exportar modelo,Экспортировать модель
+Export,Exportar,Экспорт
+Copy position,Copiar posición,Копировать положение
+Copy number,Copiar número,Копировать номер
+Copy path,Copiar ruta,Копировать путь
+Path copied,Ruta copiada,Путь скопирован
+This is where it is now.,Aquí está ahora.,Теперь он здесь.
+{n} file(s) [is|are] in this folder.,{n} {n:archivo está|archivos están} en esta carpeta.,{n} {n:файл лежит|файла лежат|файлов лежат} в этой папке.
+That file is no longer there.,Ese archivo ya no está ahí.,Этого файла там уже нет.
+Where should the texture go?,¿Dónde quieres guardar la textura?,Куда сохранить текстуру?
+Where should the textures go?,¿Dónde quieres guardar las texturas?,Куда сохранить текстуры?
+Where should the sound go?,¿Dónde quieres guardar el sonido?,Куда сохранить звук?
+Where should the picture go?,¿Dónde quieres guardar la imagen?,Куда сохранить снимок?
+Where should the video go?,¿Dónde quieres guardar el vídeo?,Куда сохранить видео?
+This is not a texture.,Esto no es una textura.,Это не текстура.
+This is not a picture.,Esto no es una imagen.,Это не изображение.
+No texture store of your game holds the textures of this model.,Ningún almacén de texturas de tu juego contiene las texturas de este modelo.,Ни одно хранилище текстур вашей игры не содержит текстур этой модели.
+No texture store of your game holds this texture.,Ningún almacén de texturas de tu juego contiene esta textura.,Ни одно хранилище текстур вашей игры не содержит этой текстуры.
+no texture store of your game holds this texture,ningún almacén de texturas de tu juego contiene esta textura,ни одно хранилище текстур вашей игры не содержит этой текстуры
+There is no sound here that can be saved.,Aquí no hay ningún sonido que se pueda guardar.,"Здесь нет звука, который можно сохранить."
+There is nothing here.,Aquí no hay nada.,Здесь ничего нет.
+This part has no model of its own.,Esta parte no tiene un modelo propio.,У этой части нет своей модели.
+The helper stopped. Try again.,El ayudante se detuvo. Inténtalo de nuevo.,Помощник остановился. Попробуйте ещё раз.
+This file took too long to read.,Este archivo tardó demasiado en leerse.,Этот файл читался слишком долго.
+This file can't be read.,No se puede leer este archivo.,Этот файл не читается.
+"This file is damaged, or made in a way that is not known yet.",Este archivo está dañado o hecho de una forma que aún no se conoce.,Этот файл повреждён или сделан неизвестным пока способом.
+This sound can’t be played.,Este sonido no se puede reproducir.,Этот звук нельзя воспроизвести.
+Can’t be played,No se puede reproducir,Не воспроизводится
+Reading the sounds,Leyendo los sonidos,Читаем звуки
+{n} sound(s),{n} {n:sonido|sonidos},{n} {n:звук|звука|звуков}
+Sounds,Sonidos,Звуки
+Length,Duración,Длина
+Save selected,Guardar selección,Сохранить выбранные
+Save all,Guardar todo,Сохранить всё
+Save as WAV,Guardar como WAV,Сохранить как WAV
+Save as Opus,Guardar como Opus,Сохранить как Opus
+Save as PNG,Guardar como PNG,Сохранить как PNG
+Save as DDS,Guardar como DDS,Сохранить как DDS
+Stereo,Estéreo,Стерео
+Mono,Mono,Моно
+Pause,Pausar,Пауза
+Select,Seleccionar,Выбрать
+Place in the sound,Posición en el sonido,Место в звуке
+How it is shown,Cómo se muestra,Как показывать
+Frame,Encuadrar,По размеру
+Reading what it is made of,Leyendo de qué está hecho,"Читаем, из чего он состоит"
+"Drag to turn, right-drag to move, scroll to come closer","Arrastra para girar, con el botón derecho para mover, rueda para acercar","Тяните, чтобы вращать, правой кнопкой — двигать, колесо — приблизить"
+{n} mesh(es),{n} {n:malla|mallas},{n} {n:сетка|сетки|сеток}
+1 mesh,1 malla,1 сетка
+{n} meshes,{n} mallas,{n} {n:сетка|сетки|сеток}
+{n} triangle(s),{n} {n:triángulo|triángulos},{n} {n:треугольник|треугольника|треугольников}
+{n} texture(s),{n} {n:textura|texturas},{n} {n:текстура|текстуры|текстур}
+Materials,Materiales,Материалы
+Details,Detalles,Подробности
+Selected texture,Textura seleccionada,Выбранная текстура
+This model has no textures of its own.,Este modelo no tiene texturas propias.,У этой модели нет своих текстур.
+Form,Formato,Формат
+Kept in,Guardada en,Хранится в
+Stored,Guardado,Занимает
+Compressed,Comprimido,Сжат
+Encrypted,Cifrado,Зашифрован
+Bones,Huesos,Кости
+Yes,Sí,Да
+Index,Indexar,Индексировать
+Indexing,Indexando,Индексация
+"Indexing, {n}%","Indexando, {n} %","Индексация, {n} %"
+Index again,Indexar de nuevo,Индексировать заново
+Stopping,Deteniendo,Останавливаем
+Everything is indexed,Todo está indexado,Всё проиндексировано
+{n} file(s) in {m} archive(s).,{n} {n:archivo|archivos} en {m} {m:archivo RPF|archivos RPF}.,{n} {n:файл|файла|файлов} в {m} {m:архиве|архивах|архивах}.
+New and changed archives are noticed by themselves.,Los archivos nuevos y modificados se detectan solos.,Новые и изменённые архивы замечаются сами.
+Indexing stopped,Indexación detenida,Индексация остановлена
+What was read so far is kept. Press Index to go on.,Se conserva lo leído hasta ahora. Pulsa Indexar para continuar.,"Прочитанное сохранено. Нажмите «Индексировать», чтобы продолжить."
+What was read so far is kept.,Se conserva lo leído hasta ahora.,Прочитанное сохранено.
+Press Index to go on.,Pulsa Indexar para continuar.,"Нажмите «Индексировать», чтобы продолжить."
+Building the map,Creando el mapa,Строим карту
+Building the map: opening the archives,Creando el mapa: abriendo los archivos,Строим карту: открываем архивы
+"Building the map: reading what things look like, {n} of {m}","Creando el mapa: leyendo el aspecto de las cosas, {n} de {m}","Строим карту: читаем, как всё выглядит, {n} из {m}"
+"Building the map: reading where things stand, {n} of {m}","Creando el mapa: leyendo dónde está cada cosa, {n} de {m}","Строим карту: читаем, где что стоит, {n} из {m}"
+Building the map: putting it together,Creando el mapa: uniéndolo todo,Строим карту: собираем вместе
+Indexing your game,Indexando tu juego,Индексируем вашу игру
+Nyxara reads where everything stands from your own map files. This happens once; after that the map opens straight away.,Nyxara lee dónde está cada cosa en los archivos del mapa de tu juego. Solo ocurre una vez; después el mapa se abre al momento.,"Nyxara читает из файлов карты вашей игры, где что стоит. Это делается один раз, потом карта открывается сразу."
+Nyxara reads where everything stands from your own map files.,Nyxara lee dónde está cada cosa en los archivos del mapa de tu juego.,"Nyxara читает из файлов карты вашей игры, где что стоит."
+This happens once; after that the map opens straight away.,Solo ocurre una vez; después el mapa se abre al momento.,"Это делается один раз, потом карта открывается сразу."
+This happens once.,Solo ocurre una vez.,Это делается один раз.
+"The list fills while the archives are read, and you can keep using Nyxara.","La lista se llena mientras se leen los archivos, y puedes seguir usando Nyxara.","Список заполняется, пока читаются архивы, а Nyxara можно пользоваться дальше."
+{A} has not been indexed yet,{A}: aún no se ha indexado,{A}: ещё не проиндексировано
+Indexing was stopped.,La indexación se detuvo.,Индексация была остановлена.
+Nothing has been found yet. This list fills while your game is read.,Aún no se ha encontrado nada. Esta lista se llena mientras se lee tu juego.,"Пока ничего не найдено. Список заполняется, пока читается ваша игра."
+Nothing has been found yet.,Aún no se ha encontrado nada.,Пока ничего не найдено.
+This list fills while your game is read.,Esta lista se llena mientras se lee tu juego.,"Список заполняется, пока читается ваша игра."
+Working out the file names,Averiguando los nombres de los archivos,Определяем имена файлов
+Working out the file names: {n} of {m},Averiguando los nombres de los archivos: {n} de {m},Определяем имена файлов: {n} из {m}
+It does not stand on the map,No está en el mapa,Её нет на карте
+It may be used by the game’s scripts or lie in an interior.,Puede que lo usen los scripts del juego o que esté en un interior.,"Возможно, её используют скрипты игры или она находится в интерьере."
+Filter map files,Filtrar archivos del mapa,Фильтр файлов карты
+VISE folder,Carpeta de VISE,Папка VISE
+Optional. The folder with vise_core.dll in it. You only need it for VISE mods.,Opcional. La carpeta que contiene vise_core.dll. Solo la necesitas para los mods de VISE.,Необязательно. Папка с файлом vise_core.dll. Нужна только для модов VISE.
+I don’t use VISE,No uso VISE,Я не использую VISE
+Choose your VISE folder,Elige tu carpeta de VISE,Выберите папку VISE
+"vise_core.dll isn’t in this folder, so VISE mods won’t load.","vise_core.dll no está en esta carpeta, así que los mods de VISE no se cargarán.","В этой папке нет vise_core.dll, поэтому моды VISE не загрузятся."
+"vise_core.dll isn't in this folder, so VISE mods won't load.","vise_core.dll no está en esta carpeta, así que los mods de VISE no se cargarán.","В этой папке нет vise_core.dll, поэтому моды VISE не загрузятся."
+No vise_core.dll,Sin vise_core.dll,Нет vise_core.dll
+New folder,Carpeta nueva,Новая папка
+That is not your VISE folder.,Esa no es tu carpeta de VISE.,Это не папка VISE.
+More folders were found,Se encontraron más carpetas,Найдены ещё папки
+"They are filled in below. Check them, then save.",Están rellenadas abajo. Compruébalas y guarda.,Они подставлены ниже. Проверьте их и сохраните.
+They are filled in below.,Están rellenadas abajo.,Они подставлены ниже.
+No mods folder found,No se encontró la carpeta de mods,Папка модов не найдена
+It appears when you choose your launcher.,Aparece cuando eliges tu lanzador.,"Она появится, когда вы выберете лаунчер."
+Looking in your Downloads folder,Buscando en tu carpeta de descargas,Ищем в папке загрузок
+Looking in your app data,Buscando en los datos de tus aplicaciones,Ищем в данных приложений
+Looking for installed launchers,Buscando lanzadores instalados,Ищем установленные лаунчеры
+Looking through your drives,Buscando en tus unidades,Ищем на дисках
+Needs VISE,Necesita VISE,Нужен VISE
+This mod is made for VISE. Choose the folder with vise_core.dll on the Folders page.,Este mod está hecho para VISE. Elige la carpeta con vise_core.dll en la página de carpetas.,Этот мод сделан для VISE. Выберите папку с vise_core.dll на странице папок.
+The folder of VISE is not set.,La carpeta de VISE no está configurada.,Папка VISE не задана.
+New versions come from {a}.,Las versiones nuevas vienen de {a}.,Новые версии берутся с {a}.
+The map could not be built: {a},No se pudo crear el mapa: {a},Не удалось построить карту: {a}
+Clear sky,Despejado,Ясно
+Play,Reproducir,Воспроизвести
+Reading {a},Leyendo {a},Читаем {a}
+Indexing the vehicles,Indexando los vehículos,Индексируем транспорт
+Indexing the characters,Indexando los personajes,Индексируем персонажей
+Indexing the clothes,Indexando la ropa,Индексируем одежду
+Indexing the weapons,Indexando las armas,Индексируем оружие
+Indexing the animations,Indexando las animaciones,Индексируем анимации
+Indexing the cutscenes,Indexando las cinemáticas,Индексируем сцены
+Indexing the sounds,Indexando los sonidos,Индексируем звуки
+Indexing the text,Indexando los textos,Индексируем текст
+Indexing the shaders,Indexando los shaders,Индексируем шейдеры
+Indexing the map files,Indexando los archivos del mapa,Индексируем файлы карты
+Indexing the interiors,Indexando los interiores,Индексируем интерьеры
+Reading {a}: {n} files,Leyendo {a}: {n} archivos,Читаем {a}: файлов {n}
+Reading {a}: text,Leyendo {a}: textos,Читаем {a}: текст
+Reading {a}: text {n} of {m},"Leyendo {a}: textos, {n} de {m}","Читаем {a}: текст, {n} из {m}"
+Getting the list of file names,Obteniendo la lista de nombres de archivo,Загружаем список имён файлов
+Looking for file names,Buscando nombres de archivo,Ищем имена файлов
+Looking for file names in your game,Buscando nombres de archivo en tu juego,Ищем имена файлов в вашей игре
+Looking for file names in your game: {n} of {m},Buscando nombres de archivo en tu juego: {n} de {m},Ищем имена файлов в вашей игре: {n} из {m}
+The map is built as soon as your archives have been read.,El mapa se crea en cuanto se hayan leído tus archivos.,"Карта строится, как только ваши архивы будут прочитаны."
+"The archives with these files come first, and you can keep using Nyxara.","Los archivos que contienen esto van primero, y puedes seguir usando Nyxara.","Архивы с этими файлами идут первыми, а Nyxara можно пользоваться и дальше."
+game_scarlett_master.exe isn’t in this folder.,game_scarlett_master.exe no está en esta carpeta.,В этой папке нет game_scarlett_master.exe.
+Choose the folder it’s in.,Elige la carpeta donde está.,"Выберите папку, в которой он лежит."
+Your game wasn’t found,No se encontró tu juego,Ваша игра не найдена
+Choose its folder yourself.,Elige tú la carpeta.,Выберите её папку сами.
+The other folders that were found are filled in.,Las demás carpetas encontradas ya están rellenadas.,Остальные найденные папки уже указаны.
+Nyxara gets the file from the site and puts it in the right folder.,Nyxara obtiene el archivo del sitio y lo pone en la carpeta correcta.,Nyxara получит файл с сайта и положит его в нужную папку.
+Looking for the file,Buscando el archivo,Ищем файл
+Put into {a},Colocado en {a},Помещён в {a}
+This site wants something from you first.,Este sitio te pide algo primero.,Этому сайту сначала нужно что-то от вас.
+"Start the download here, and Nyxara does the rest.",Inicia la descarga aquí y Nyxara hace el resto.,"Начните загрузку здесь, а Nyxara сделает остальное."
+The file is too large.,El archivo es demasiado grande.,Файл слишком большой.
+The download stopped: {a},La descarga se detuvo: {a},Загрузка прервалась: {a}
+Prepare the files,Preparar los archivos,Подготовка файлов
+{a} needs it.,{a} lo necesita.,Это нужно для {a}.
+Nyxara installs it by itself.,Nyxara lo instala por sí solo.,Nyxara установит это сам.
+It’s in place.,Está en su sitio.,Мод на месте.
+"Nyxara is getting {a}, which it needs, and installs it by itself.","Nyxara está obteniendo {a}, que el mod necesita, y lo instala por sí solo.","Nyxara загружает {a}, который нужен моду, и установит его сам."
+Where is your launcher?,¿Dónde está tu lanzador?,Где ваш лаунчер?
+"Nyxara puts mods into the folders of VODKA, larp or the launcher you use.","Nyxara pone los mods en las carpetas de VODKA, larp o el lanzador que uses.","Nyxara кладёт моды в папки VODKA, larp или вашего лаунчера."
+"Choose its folder once, then every install is one click.",Elige su carpeta una vez y después cada instalación es un solo clic.,"Выберите его папку один раз, и дальше каждая установка будет в один клик."
+{a} mods folder,Carpeta de mods de {a},Папка модов {a}
+Your mods folder,Tu carpeta de mods,Ваша папка модов
+Your game folder,Tu carpeta del juego,Папка вашей игры
+It goes into your launcher as soon as you choose its folder.,Irá a tu lanzador en cuanto elijas su carpeta.,"Мод попадёт в лаунчер, как только вы выберете его папку."
+The author replaced the file of this version.,El autor ha reemplazado el archivo de esta versión.,Автор заменил файл этой версии.
+"This mod is made for VISE, which works beside your launcher.","Este mod está hecho para VISE, que funciona junto a tu lanzador.","Этот мод сделан для VISE, а VISE работает рядом с вашим лаунчером."
+Choose the folder of your launcher first.,Elige primero la carpeta de tu lanzador.,Сначала выберите папку вашего лаунчера.
+"This mod is made for VISE, and VISE is not beside your launcher yet.","Este mod está hecho para VISE, y VISE aún no está junto a tu lanzador.","Этот мод сделан для VISE, а VISE ещё не лежит рядом с вашим лаунчером."
+Switched off in VODKA,Desactivado en VODKA,Выключено в VODKA
+Native mods are off in the VODKA launcher.,Los mods nativos están desactivados en el lanzador de VODKA.,В лаунчере VODKA выключены нативные моды (Native mods).
+Open Mods there and switch Native mods on.,Abre Mods allí y activa Native mods.,Откройте там раздел Mods и включите Native mods.
+Get VISE,Obtener VISE,Получить VISE
+Get VISE from its GitHub page and install it now?,¿Obtener VISE de su página de GitHub e instalarlo ahora?,Получить VISE с его страницы на GitHub и установить сейчас?

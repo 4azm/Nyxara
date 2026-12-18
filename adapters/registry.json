@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "adapters": [
+    {
+      "id": "scarlett",
+      "name": "Scarlett Community Build",
+      "executable": "game_scarlett_master.exe",
+      "plugin_dir": "",
+      "script_dir": "scripts",
+      "archive_dir": "",
+      "cache_dir": "",
+      "launch_args": []
+    }
+  ]
+}

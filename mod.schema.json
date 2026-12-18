@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nyxara - mod.json",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"},
+    "name": {"type": "string"},
+    "version": {"type": "string"},
+    "author": {"type": "string"},
+    "description": {"type": "string"},
+    "loader": {"type": ["string", "null"], "description": "Loader name configured in the Game tab."},
+    "requires": {"type": "array", "items": {"oneOf": [
+      {"type": "string", "examples": ["core-lib >=2.0"]},
+      {"type": "object", "required": ["id"], "properties": {"id": {"type": "string"}, "version": {"type": "string"}}}]}},
+    "conflicts": {"type": "array", "items": {"type": "string"}},
+    "game_builds": {"type": "array", "items": {"type": "string"}, "description": "Tested exe versions or SHA-256 hashes."},
+    "category": {"enum": ["Vehicles", "Scripts", "Visuals", "Maps", "Audio", "Overhauls", "Other"]},
+    "github": {"type": "string", "description": "owner/repo, used to check GitHub releases for updates."},
+    "target_dir": {"type": "string", "description": "Prefix added to every installed path."},
+    "install": {"type": "array", "items": {"type": "object", "required": ["from", "to"],
+      "properties": {"from": {"type": "string"}, "to": {"type": "string"}}}}
+  },
+  "anyOf": [{"required": ["name"]}, {"required": ["id"]}]
+}
