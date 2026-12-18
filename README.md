@@ -8,7 +8,7 @@ A Multi-Purpose Modding Toolkit for Grand Theft Auto VI.
 > Auto is their trademark. Nyxara contains no game files and does not provide the game. Use mods offline only.
 
 ## Installation
-1. Download [Nyxara.exe](https://github.com/4azm/Nyxara/releases/latest/download/Nyxara.exe).
+1. Download [Nyxara.exe](https://github.com/Aciseus/Nyxara/releases).
 2. Double-click it.
 
 That is all. There is nothing to install, no other file to download and no command to run. It needs 64-bit Windows 10 or 11.
@@ -31,7 +31,7 @@ English, Spanish and Russian. [The guide](docs/guide.md) explains each part.
 
 ## Known Limits
 - This version has been tested with made-up game files, not yet with a full copy of the game. If something does not work,
-  please [open an issue](https://github.com/4azm/Nyxara/issues/new/choose).
+  please [open an issue](https://github.com/Aciseus/Nyxara/issues).
 - The map does not show roads and paths, grass, or the insides of buildings yet.
 - Animations and cutscene clips can be listed, not played. Shaders can be read as bytes, not as code.
 
@@ -45,4 +45,5 @@ You can change code, report problems, suggest ideas, correct translations, add s
 security problem, see [SECURITY.md](SECURITY.md).
 
 ## Licence
-Nyxara is **proprietary, source-available software**. The source code is visible so the community can meaningfully contribute, the software is free to use however, all rights belong exclusively to the author, and you may **not** claim authorship, sell, or redistribute the software or its code. See [`LICENSE.md`](LICENSE.md) for full terms and restrictions. Open Source components included in Nyxara are listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+Nyxara is **proprietary, source-available software**. The source code is visible so that the community can meaningfully contribute, the software is free to use; however, all rights belong exclusively to **[Aciseus](https://github.com/Aciseus)**, and you may **not** claim authorship/ownership, sell, or redistribute the software or its code. See [`LICENSE.md`](LICENSE.md) for full terms and restrictions. Open-Source components included in Nyxara are listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
