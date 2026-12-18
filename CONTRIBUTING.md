@@ -1,6 +1,6 @@
 # Contributing to Nyxara
 
-Nyxara is proprietary software owned by **Aciseus** (`https://github.com` / Discord: `@aciseus`). While the source code is public so anyone can inspect it, fork it on GitHub, and submit improvements, all use and distribution remain governed by the repository's [`LICENSE`](LICENSE) (All Rights Reserved).
+Nyxara is proprietary software owned by **Aciseus** (`https://github.com` / Discord: `@aciseus`). While the source code is public so anyone can inspect it, fork it on GitHub, and submit improvements, all use and distribution remain governed by the repository's [`LICENSE.md`](LICENSE.md) (All Rights Reserved).
 
 Here is how you can help:
 
@@ -17,7 +17,7 @@ Here is how you can help:
 ## Send a change
 
 1. Fork the repository on GitHub (or open a file and click the pencil icon to let GitHub create a fork for you).
-2. Clone your fork locally if needed to test your changes under the limited evaluation/contribution permission in [`LICENSE`](LICENSE).
+2. Clone your fork locally if needed to test your changes under the limited evaluation/contribution permission in [`LICENSE.md`](LICENSE.md).
 3. Make your change and open a Pull Request against `main`, keeping the contributor terms line in the Pull Request description.
 
 An automated check runs on every Pull Request and flags any issues. Aciseus decides what gets merged.
@@ -61,8 +61,8 @@ Add a `mod.json` to your mod and Nyxara knows its name, version and what it need
 
 By submitting a Pull Request or contribution to this repository, you agree that:
 
-1. **Ownership & License Grant:** You transfer and assign all copyright ownership of your contribution to **Aciseus** (`https://github.com` / Discord: `@aciseus`) ("the Copyright Holder"), and to the extent any rights cannot be assigned, you grant the Copyright Holder a perpetual, worldwide, royalty-free, non-exclusive, irrevocable license to use, modify, publish, distribute, sublicense, and include your contribution as part of Nyxara under the repository's [`LICENSE`](LICENSE) or any future terms.
-2. **Fork & Local Testing Limits:** Your fork and local copy of the repository remain strictly subject to the [`LICENSE`](LICENSE)—you may not redistribute, publish, share, host, or sell your fork or any modified version outside of submitting Pull Requests back to this repository.
+1. **Ownership & License Grant:** You transfer and assign all copyright ownership of your contribution to **Aciseus** (`https://github.com` / Discord: `@aciseus`) ("the Copyright Holder"), and to the extent any rights cannot be assigned, you grant the Copyright Holder a perpetual, worldwide, royalty-free, non-exclusive, irrevocable license to use, modify, publish, distribute, sublicense, and include your contribution as part of Nyxara under the repository's [`LICENSE.md`](LICENSE.md) or any future terms.
+2. **Fork & Local Testing Limits:** Your fork and local copy of the repository remain strictly subject to [`LICENSE.md`](LICENSE.md)—you may not redistribute, publish, share, host, or sell your fork or any modified version outside of submitting Pull Requests back to this repository.
 3. **Original Work:** You wrote the contribution yourself, or have full legal right to submit it, and any employer does not claim rights over it. Clearly credit any third-party text or assets along with their license.
 4. **No Prohibited Content:** Your submission contains no copyrighted game files, leaked material, private keys, or malware.
 5. **Unpaid & As-Is:** Contributions are voluntary and unpaid unless agreed otherwise in writing by Aciseus, and are provided "as is" without warranty.
