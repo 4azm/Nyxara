@@ -1,4 +1,4 @@
-# Changelog
+# <img src="logo.png" width="36" height="36" align="absmiddle" alt="Nyxara Logo" /> Changelog
 
 ### v1.0.0 — Initial Release
 Initial Release of the Nyxara Multi-Purpose Modding Tool
