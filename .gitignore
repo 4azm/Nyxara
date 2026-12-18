@@ -1,0 +1,8 @@
+# Programs and files of the game never belong in this repository
+*.exe
+*.dll
+*.asi
+*.zip
+*.rpf
+*.ttpf
+__pycache__/
