@@ -1,4 +1,4 @@
-# Security Policy
+# <img src="logo.png" width="36" height="36" align="absmiddle" alt="Nyxara Logo" /> Security Policy
 
 ## Supported Versions
 
