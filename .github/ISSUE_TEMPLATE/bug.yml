@@ -1,0 +1,45 @@
+name: Something does not work
+description: Report a problem in Nyxara
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: For a problem with one mod, ask its author first. Do not attach game files.
+  - type: input
+    id: version
+    attributes:
+      label: Nyxara version
+      description: It is at the bottom of the sidebar.
+      placeholder: 1.4.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: runner
+    attributes:
+      label: Program that runs the game
+      placeholder: Name and version, if the problem is about starting the game
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: "1. Open ...\n2. Choose ..."
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: In Nyxara, open Crash help, choose Export report, and drag the file here. Look through it before you share it.
