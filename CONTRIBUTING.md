@@ -1,6 +1,5 @@
 # <img src="logo.png" width="36" height="36" align="absmiddle" alt="Nyxara Logo" /> Contributing to Nyxara
 
-
 Nyxara is proprietary software owned by **Aciseus** (`https://github.com` / Discord: `@aciseus`). While the source code is public so anyone can inspect it, fork it on GitHub, and submit improvements, all use and distribution remain governed by the repository's [`LICENSE.md`](LICENSE.md) (All Rights Reserved).
 
 Here is how you can help:
