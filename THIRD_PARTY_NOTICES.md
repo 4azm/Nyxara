@@ -6,7 +6,7 @@ Parts under the LGPL are included unchanged. You may replace them with a version
 errors in such a version. The file Nyxara_open_source_parts.zip beside every release contains a small program for this,
 replace_library.py, and the source code of the smaller LGPL libraries:
 
-  https://github.com/4azm/Nyxara-Mod-Manager/releases
+  https://github.com/Aciseus/Nyxara/releases
 
 Qt 6 with Qt WebEngine, PySide6, Shiboken6 (6.12.1)
 Licence: LGPL-3.0
